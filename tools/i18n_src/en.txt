@@ -1,0 +1,357 @@
+0|Nakayoshi Island — About
+1|Nakayoshi Island
+2|Illustration of Nakayoshi Island
+3|🏝 Play the game
+4|What kind of game?
+5|A relaxing game about living on a small island with animal friends. Playable on phones and computers.
+6|Walk the island
+7|: Walk with the pad at the bottom left, by tapping the screen, or with the keyboard (arrow keys / WASD).
+8|Talk to the animals
+9|: Six animals live on the island (rabbit, bear, cat, dog, penguin and pig). Talk to them every day to become friends — sometimes they give you presents.
+10|Fishing
+11|: Hold the fishing rod, face the sea from the beach and press the button. When the float sinks and "!" appears, pull right away.
+12|Bug catching
+13|: Hold the net, get close to a bug and press the button. Get too close and it flies away.
+14|Fruit
+15|: Shake apple, peach and mandarin trees and the fruit falls down.
+16|Shop
+17|: At Maron the hedgehog's shop, sell fish, bugs and fruit to save coins, then buy tools, furniture and clothes.
+18|Home
+19|: Decorate your tent with furniture. When you have saved enough coins, you can move into a bigger house.
+20|Encyclopedia
+21|: Collect 10 kinds of fish and 10 kinds of bugs. Some only appear at night.
+22|Morning, day and night on the island follow the clock of the device you play on. All characters, art and sounds are original to this game.
+23|Saving and transferring records
+24|Your records (coins, items, encyclopedia, furniture, clothes and friendship with the animals) are saved in
+25|this browser
+26|. They may be lost when:
+27|you haven't played in Safari on iPhone for about 7 days
+28|you clear your browser history or site data
+29|you play in private mode
+30|Other browsers and devices have separate records. Before changing phones, use the
+31|transfer page (shared by all games)
+32|to issue a transfer ID and write it down. Updates never erase your records.
+33|Folder structure (where the files are)
+34|├─ index.html          … this page (about page)
+35|├─ version.json        … publish date-time (for the auto-update check)
+36|├─ i18n/               … translations for 17 languages (i18n.js and one file per language)
+37|│   ├─ stamp.py        … writes the publish date-time (version)
+38|│   └─ autoupdate.py   … writes the auto-update code
+39|└─ game/               … the game itself (https://nikkukyuu-code.github.io/nakayoshi-shima/game/)
+40|├─ index.html      … title, island, encyclopedia, shop, items, home and how-to screens
+41|├─ css/style.css   … look (phone-width layout)
+42|├─ js/data.js      … data for fish, bugs, fruit, furniture, clothes, tools and animals, plus the publish date-time
+43|├─ js/art.js       … art (original pictures drawn on a canvas)
+44|├─ js/save.js      … saving records (a system where nothing decreases)
+45|├─ js/meta.js      … version display and access count
+46|├─ js/sound.js     … sound effects
+47|├─ js/game.js      … game logic (walking, talking, fishing, bug catching, shop, home)
+48|└─ assets/         … image folder (empty, because all art is drawn by the program)
+49|Saved data (localStorage)
+50|Contents
+51|Coins (total earned / total spent), items, encyclopedia, tools, clothes, furniture layout, friendship with the animals, fruit trees
+52|Backup of the above (saved together every time)
+53|Settings (sound on/off)
+54|Version (publish date-time):
+55|Play the game
+56|Game list (top page)
+57|Transfer
+58|Free Game Mugen
+59|Browser game "Nakayoshi Island" — you can play other games here too
+60|📤 Share
+61|🔊 Sound ON
+62|Nakayoshi Island
+63|∅
+64|🏝 Play
+65|📖 Encyclopedia
+66|0/20 kinds
+67|🛒 Shop
+68|Sell / Buy
+69|❓ How to play
+70|🔄 Transfer
+71|New phone / move data
+72|⚠ Your records may be lost:
+73|· when you haven't played in Safari on iPhone for about 7 days
+74|· when you clear your browser history or site data
+75|· when you play in private mode
+76|* Records are saved only in this browser (separate from other browsers/devices).
+77|Before getting a new phone, issue a transfer ID with "Transfer" and write it down (shared by all games — you can restore with just the ID and a number).
+78|Go to the transfer page ›
+79|Version —
+80|Access —
+81|About this game (about page)
+82|Game list
+83|Menu
+84|Move
+85|Empty hands
+86|Switch
+87|Check
+88|Stop
+89|◀ Back
+90|🐟 Fish
+91|🦋 Bugs
+92|To menu
+93|Welcome! This is Maron's shop.
+94|coins
+95|💰 Sell
+96|🛍 Buy
+97|Items
+98|Tent
+99|Tap a square to place furniture. Tap placed furniture to put it away.
+100|Buy "Move into a house" at the shop to get a bigger room.
+101|How to play
+102|: Slide your finger on the pad at the bottom left, tap where you want to go, or use the arrow keys / WASD.
+103|: Use the big button at the bottom right (Space / Enter) to talk to or check things nearby. Its label changes to what you can do right now.
+104|: The "Switch" button (Q key) cycles between empty hands, the fishing rod and the net.
+105|Fishing
+106|: Hold the fishing rod, face the sea from the beach and press the button. A small twitch of the float means wait. When the float sinks and "!" appears, press right away.
+107|: Hold the net, get close to a bug and press the button. If you keep walking and get too close, it flies away.
+108|: Press the button in front of a tree with fruit to shake it and make the fruit fall. Walk over fallen fruit to pick it up. Fruit grows back in about 4 hours.
+109|Animals
+110|: Six animals live on the island. Talk to them every day to become friends — sometimes they give you presents.
+111|: Sell fish, bugs and fruit to save coins, and buy tools, furniture and clothes.
+112|: Enter your tent to place the furniture you bought anywhere you like. When you have saved enough, you can move into a bigger house.
+113|Morning and night
+114|: Island time is the same as your clock. Some fish and bugs only appear at night.
+115|: Fish and bugs you catch are recorded. 20 kinds in total.
+116|Your records are saved automatically. Open items, the encyclopedia and your home from the menu (☰ / Esc key).
+117|🎒 Items
+118|🏠 Home
+119|🏁 To title
+120|▶ Continue
+121|Welcome to Nakayoshi Island!
+122|Welcome! I'm Maron from the shop. Here's a little gift to celebrate your island life.
+123|You got a fishing rod, a net and 300 coins!
+124|Talk to the animals, catch fish and bugs, and take it easy.
+125|Start
+126|Which furniture will you place?
+127|Sardine
+128|A small fish that swims in schools. Its silver scales sparkle.
+129|Horse mackerel
+130|A row of hard, spiky scales runs along its side.
+131|Flounder
+132|A flat fish that lies still on the sea floor. Both eyes are on one side of its body.
+133|Sea bass
+134|A "promotion fish" whose name changes as it grows bigger.
+135|Pufferfish
+136|When angry, it puffs up its belly and becomes perfectly round.
+137|Octopus
+138|Clings to rocks with its eight arms and escapes by squirting ink.
+139|Sea bream
+140|A red, lucky fish often eaten on days of celebration.
+141|Skipjack tuna
+142|Swims very fast. It is the base of a tasty soup stock.
+143|Tuna
+144|The sprinter of the sea — it can't breathe unless it keeps swimming.
+145|Oarfish
+146|A long silver body with red fins. A deep-sea fish that is very rarely seen.
+147|Cabbage white
+148|A butterfly with white wings. It loves cabbage fields.
+149|Swallowtail
+150|A big butterfly with a beautiful black and yellow pattern.
+151|Honeybee
+152|A hard worker that gathers flower nectar and carries it to the hive.
+153|Ladybug
+154|Red with black polka dots. It is said to bring good luck.
+155|Dragonfly
+156|It only flies forward, so it is also called the "victory bug".
+157|Cicada
+158|Sings loudly on summer trees: meeen, meeen.
+159|Bell cricket
+160|An autumn insect that sings beautifully: riiin, riiin.
+161|Firefly
+162|An insect with a glowing tail. It lives near clean water.
+163|Rhinoceros beetle
+164|The king of bugs, proud of its big horn.
+165|Stag beetle
+166|Grips trees with its big jaws. Very popular.
+167|Apple
+168|Sweet and sour, and nice and crunchy.
+169|Peach
+170|Soft and very sweet.
+171|Mandarin
+172|Smells wonderful when you peel it.
+173|Wooden chair
+174|A simple chair made of wood.
+175|Round table
+176|A round table everyone can sit around.
+177|Round rug
+178|A fluffy carpet. It's warm to sit on.
+179|Houseplant
+180|A little green makes a room feel lively.
+181|Lamp
+182|Lights the room with a warm glow.
+183|Dresser
+184|Holds lots of clothes.
+185|Bookshelf
+186|Line up your favorite books.
+187|Bed
+188|A fluffy bed for a sound sleep.
+189|Grandfather clock
+190|Tick-tock, it counts the time.
+191|TV
+192|You might be able to watch island news... maybe.
+193|Aquarium
+194|A tank with little fish swimming in it.
+195|Piano
+196|Plink! It makes a lovely sound.
+197|Yellow shirt
+198|Your favorite shirt, worn since you came to the island.
+199|Red shirt
+200|A cheerful red shirt.
+201|Blue shirt
+202|A blue shirt the color of the sea.
+203|Striped shirt
+204|White and navy stripes. Like a sailor.
+205|Green hoodie
+206|It has a hood — perfect for evening walks.
+207|Straw hat
+208|Perfect for sunny days.
+209|Knit cap
+210|A warm wool cap.
+211|Fishing rod
+212|Use it facing the sea to catch fish.
+213|Net
+214|Use it near a bug to catch it.
+215|Sturdy fishing rod
+216|Gives you longer to pull after the "!", and big fish bite more often.
+217|Big net
+218|Reaches bugs farther away and lets fewer escape.
+219|Move into a house
+220|Move from the tent into a roomy house. You can place up to 20 pieces of furniture.
+221|House
+222|Miruru
+223|Rabbit
+224|Energetic
+225|Full of energy today too! Let's run together!
+226|I ran around the whole island and now I'm hungry.
+227|Hey, hey, want to have a bug-catching contest? I won't lose!
+228|Morning air feels sooo nice, doesn't it!
+229|If I jump, I feel like I could touch the clouds!
+230|Since you came, the island has become even more fun!
+231|Gonbee
+232|Bear
+233|Laid-back
+234|Yaaawn... nice weather makes me sleepy.
+235|Why is honey so delicious, I wonder...
+236|No need to hurry. Time on the island goes slowly.
+237|I was just napping under a tree.
+238|Fishing? I'm good at waiting.
+239|Being with you somehow makes me feel calm.
+240|Chocola
+241|Cat
+242|Stylish
+243|Those clothes are not bad at all.
+244|How do you like my outfit today?
+245|Tell me when new clothes come into the shop.
+246|Decorating a room really shows your taste.
+247|Having tea by the sea is my favorite thing.
+248|Will you show me your house sometime?
+249|Hayate
+250|Dog
+251|Sporty
+252|Alright, I'm running 10 laps of the island today too!
+253|Food tastes great after a workout!
+254|To catch big fish, you need strong arms too!
+255|Nobody beats me in a race!
+256|You should try morning stretches too!
+257|You've got a great look on your face! Keep it up!
+258|Penta
+259|Penguin
+260|Know-it-all
+261|Did you know? Dragonflies only fly forward.
+262|At night, different bugs and fish come out.
+263|Filling the encyclopedia is fun, like doing research.
+264|I come from a cold place. This island is nice and warm.
+265|They say fireflies glow near clean water.
+266|Tuna can't breathe unless they keep swimming.
+267|Momoko
+268|Pig
+269|Kind
+270|I'm so happy you came again today.
+271|Aren't you hungry? Shake a tree and fruit will fall.
+272|Watering the flowers is my daily joy.
+273|Don't push yourself when you're tired.
+274|When everyone gets along, the island seems to smile too.
+275|If anything's wrong, just tell me anytime.
+276|Maron
+277|Hedgehog
+278|Good morning!
+279|Hello!
+280|It's evening already.
+281|Good evening. The island is lovely at night too.
+282|{0}/{1} kinds
+283|The {0} got away!
+284|Next
+285|Pull!
+286|Pull
+287|Enter
+288|Talk
+289|Catch
+290|Fish
+291|Shake
+292|This is {0}'s house.
+293|Face the sea and use your fishing rod
+294|There's nothing nearby
+295|Here, please take this!
+296|You got: {0}!
+297|You shook the tree. Nothing fell.
+298|No fruit right now. Come back later.
+299|{0} fell down!
+300|It got away...
+301|Too late... it got away.
+302|You reeled in your line
+303|Too early! It got away...
+304|You caught a {0}!
+305|You caught a {0}!
+306|Sells for {0} coins
+307|You picked up: {0}!
+308|{0} coins
+309|You have nothing to sell. Go catch some fish and bugs!
+310|Sell all fish, bugs and fruit
+311|That's {0} coins in total!
+312|Sell 1
+313|I bought your {0} for {1} coins!
+314|Sell all
+315|Tools
+316|Owned
+317|Buy
+318|You bought: {0}!
+319|Furniture
+320|Owned: {0}
+321|Clothes
+322|Moved in
+323|Move complete! Enjoy your roomier home.
+324|Fish, bugs and fruit
+325|You don't have anything yet
+326|Placed at home: {0}
+327|To home
+328|You don't have any furniture yet. You can buy some at the shop.
+329|Wearing
+330|Wear
+331|Take off
+332|Hold
+333|You're using the better tool above
+334|Furniture placed {0}/{1}
+335|Place furniture
+336|No furniture to place. Buy some at the shop or get it from the animals.
+337|Found {0}/{1} kinds
+338|Any time
+339|Morning to evening (5:00–18:00)
+340|Night (18:00–5:00)
+341|Appears: {0}
+342|Where: {0}
+343|Flying
+344|On flowers
+345|On tree trunks
+346|On the grass
+347|Sea
+348|Price: {0} coins
+349|Caught: {0}
+350|Not found yet.
+351|🔇 Sound OFF
+352|Share on X
+353|Share on LINE
+354|Link copied
+355|Version {0}
+356|Access {0}

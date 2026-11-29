@@ -1,0 +1,357 @@
+0|Ilha Nakayoshi — Sobre
+1|Ilha Nakayoshi
+2|Ilustração da Ilha Nakayoshi
+3|🏝 Jogar
+4|Que tipo de jogo é?
+5|Um jogo tranquilo sobre viver numa pequena ilha com amigos animais. Dá para jogar no celular e no computador.
+6|Passeie pela ilha
+7|: Ande com o controle no canto inferior esquerdo, tocando na tela ou pelo teclado (setas / WASD).
+8|Converse com os animais
+9|: Seis animais vivem na ilha (coelho, urso, gato, cachorro, pinguim e porquinho). Converse com eles todos os dias para virar amigo — às vezes eles dão presentes.
+10|Pesca
+11|: Segure a vara, olhe para o mar a partir da praia e aperte o botão. Quando a boia afundar e aparecer "!", puxe na hora.
+12|Caçar insetos
+13|: Segure a rede, chegue perto de um inseto e aperte o botão. Se chegar perto demais, ele foge voando.
+14|Frutas
+15|: Sacuda macieiras, pessegueiros e pés de tangerina e as frutas caem.
+16|Loja
+17|: Na loja da ouriça Maron, venda peixes, insetos e frutas para juntar moedas e compre ferramentas, móveis e roupas.
+18|Casa
+19|: Decore sua barraca com móveis. Quando juntar moedas suficientes, pode se mudar para uma casa maior.
+20|Enciclopédia
+21|: Colecione 10 tipos de peixes e 10 tipos de insetos. Alguns só aparecem à noite.
+22|Manhã, dia e noite na ilha seguem o relógio do seu aparelho. Todos os personagens, desenhos e sons são originais deste jogo.
+23|Salvar e transferir dados
+24|Seus dados (moedas, itens, enciclopédia, móveis, roupas e amizade com os animais) ficam salvos
+25|neste navegador
+26|. Eles podem ser perdidos se:
+27|você ficar uns 7 dias sem jogar no Safari do iPhone
+28|você apagar o histórico do navegador ou os dados do site
+29|você jogar no modo privado
+30|Outros navegadores e aparelhos têm dados separados. Antes de trocar de celular, use a
+31|página de transferência (comum a todos os jogos)
+32|para gerar um ID de transferência e anote-o. Atualizações nunca apagam seus dados.
+33|Estrutura de pastas (onde ficam os arquivos)
+34|├─ index.html          … esta página (sobre)
+35|├─ version.json        … data e hora de publicação (para a verificação de atualização automática)
+36|├─ i18n/               … traduções em 17 idiomas (i18n.js e um arquivo por idioma)
+37|│   ├─ stamp.py        … grava a data e hora de publicação (versão)
+38|│   └─ autoupdate.py   … grava o código de atualização automática
+39|└─ game/               … o jogo em si (https://nikkukyuu-code.github.io/nakayoshi-shima/game/)
+40|├─ index.html      … telas de título, ilha, enciclopédia, loja, itens, casa e como jogar
+41|├─ css/style.css   … aparência (layout na largura do celular)
+42|├─ js/data.js      … dados de peixes, insetos, frutas, móveis, roupas, ferramentas e animais, e a data de publicação
+43|├─ js/art.js       … gráficos (desenhos originais feitos num canvas)
+44|├─ js/save.js      … salvamento dos dados (um sistema em que nada diminui)
+45|├─ js/meta.js      … exibição da versão e contador de acessos
+46|├─ js/sound.js     … efeitos sonoros
+47|├─ js/game.js      … lógica do jogo (andar, conversar, pescar, caçar insetos, loja, casa)
+48|└─ assets/         … pasta de imagens (vazia, pois o programa desenha tudo)
+49|Dados salvos (localStorage)
+50|Conteúdo
+51|Moedas (total ganho / gasto), itens, enciclopédia, ferramentas, roupas, disposição dos móveis, amizade com os animais, árvores frutíferas
+52|Cópia de segurança do item acima (salva junto toda vez)
+53|Configurações (som ligado/desligado)
+54|Versão (data de publicação):
+55|Jogar
+56|Lista de jogos (página inicial)
+57|Transferir
+58|Free Game Mugen
+59|Jogo de navegador "Ilha Nakayoshi" — aqui você também pode jogar outros jogos
+60|📤 Compartilhar
+61|🔊 Som LIGADO
+62|Ilha Nakayoshi
+63|∅
+64|🏝 Jogar
+65|📖 Enciclopédia
+66|0/20 tipos
+67|🛒 Loja
+68|Vender / Comprar
+69|❓ Como jogar
+70|🔄 Transferir
+71|Celular novo / mover dados
+72|⚠ Seus dados podem ser perdidos:
+73|· se ficar uns 7 dias sem jogar no Safari do iPhone
+74|· se apagar o histórico do navegador ou os dados do site
+75|· se jogar no modo privado
+76|* Os dados ficam salvos só neste navegador (separados de outros navegadores/aparelhos).
+77|Antes de trocar de celular, gere um ID em "Transferir" e anote-o (comum a todos os jogos — dá para recuperar só com o ID e um número).
+78|Ir para a página de transferência ›
+79|Versão —
+80|Acessos —
+81|Sobre este jogo (página sobre)
+82|Lista de jogos
+83|Menu
+84|Mover
+85|Mãos vazias
+86|Trocar
+87|Olhar
+88|Parar
+89|◀ Voltar
+90|🐟 Peixes
+91|🦋 Insetos
+92|Ao menu
+93|Bem-vindo! Esta é a loja da Maron.
+94|moedas
+95|💰 Vender
+96|🛍 Comprar
+97|Itens
+98|Barraca
+99|Toque num quadrado para colocar um móvel. Toque num móvel colocado para guardá-lo.
+100|Compre "Mudar para uma casa" na loja para ter um quarto maior.
+101|Como jogar
+102|: Deslize o dedo no controle do canto inferior esquerdo, toque aonde quer ir ou use as setas / WASD.
+103|: Com o botão grande no canto inferior direito (Espaço / Enter) você conversa com o que está perto ou examina. O texto dele muda conforme o que dá para fazer.
+104|: O botão "Trocar" (tecla Q) alterna entre mãos vazias, vara de pesca e rede.
+105|Pesca
+106|: Segure a vara, olhe para o mar a partir da praia e aperte o botão. Se a boia só tremer, espere. Quando afundar e aparecer "!", aperte na hora.
+107|: Segure a rede, chegue perto de um inseto e aperte o botão. Se continuar andando e chegar perto demais, ele foge.
+108|: Aperte o botão na frente de uma árvore com frutas para sacudi-la. Passe por cima das frutas caídas para pegá-las. Elas crescem de novo em umas 4 horas.
+109|Animais
+110|: Seis animais vivem na ilha. Converse com eles todos os dias para virar amigo — às vezes eles dão presentes.
+111|: Venda peixes, insetos e frutas para juntar moedas e compre ferramentas, móveis e roupas.
+112|: Entre na barraca para colocar os móveis comprados onde quiser. Quando juntar o suficiente, pode se mudar para uma casa maior.
+113|Manhã e noite
+114|: A hora da ilha é a mesma do seu relógio. Alguns peixes e insetos só aparecem à noite.
+115|: Os peixes e insetos que você pega são registrados. 20 tipos no total.
+116|Seus dados são salvos automaticamente. Abra os itens, a enciclopédia e sua casa pelo menu (☰ / tecla Esc).
+117|🎒 Itens
+118|🏠 Casa
+119|🏁 Ao título
+120|▶ Continuar
+121|Bem-vindo à Ilha Nakayoshi!
+122|Olá! Sou a Maron, da loja. Aqui vai um presentinho para celebrar sua vida na ilha.
+123|Você ganhou uma vara de pesca, uma rede e 300 moedas!
+124|Converse com os animais, pegue peixes e insetos e viva com calma.
+125|Começar
+126|Qual móvel você vai colocar?
+127|Sardinha
+128|Um peixinho que nada em cardumes. Suas escamas prateadas brilham.
+129|Carapau
+130|Tem uma fileira de escamas duras e espinhosas ao longo do corpo.
+131|Linguado
+132|Um peixe achatado que fica parado no fundo do mar. Os dois olhos ficam do mesmo lado.
+133|Robalo
+134|Um "peixe de promoção", cujo nome muda conforme cresce.
+135|Baiacu
+136|Quando fica bravo, enche a barriga e fica redondinho.
+137|Polvo
+138|Gruda nas rochas com seus oito braços e foge soltando tinta.
+139|Pargo
+140|Um peixe vermelho de boa sorte, muito comido em dias de festa.
+141|Bonito-listrado
+142|Nada muito rápido. É a base de um caldo delicioso.
+143|Atum
+144|O velocista do mar — só consegue respirar se continuar nadando.
+145|Peixe-remo
+146|Corpo longo e prateado com nadadeiras vermelhas. Um peixe das profundezas muito raro de ver.
+147|Borboleta-da-couve
+148|Uma borboleta de asas brancas. Adora plantações de couve.
+149|Rabo-de-andorinha
+150|Uma borboleta grande com um lindo desenho preto e amarelo.
+151|Abelha
+152|Uma trabalhadora que coleta néctar das flores e leva para a colmeia.
+153|Joaninha
+154|Vermelha com bolinhas pretas. Dizem que traz sorte.
+155|Libélula
+156|Só voa para a frente, por isso também é chamada de "inseto da vitória".
+157|Cigarra
+158|Canta alto nas árvores de verão: miiin, miiin.
+159|Grilo-sino
+160|Um inseto de outono que canta lindamente: riiin, riiin.
+161|Vaga-lume
+162|Um inseto de cauda brilhante. Vive perto de água limpa.
+163|Besouro-rinoceronte
+164|O rei dos insetos, orgulhoso do seu grande chifre.
+165|Besouro-veado
+166|Agarra as árvores com suas grandes mandíbulas. Muito popular.
+167|Maçã
+168|Agridoce e crocante.
+169|Pêssego
+170|Macio e muito doce.
+171|Tangerina
+172|Tem um cheiro ótimo quando você descasca.
+173|Cadeira de madeira
+174|Uma cadeira simples de madeira.
+175|Mesa redonda
+176|Uma mesa redonda onde todos cabem.
+177|Tapete redondo
+178|Um tapete fofinho. Sentar nele é quentinho.
+179|Planta de casa
+180|Um pouco de verde deixa o quarto mais vivo.
+181|Luminária
+182|Ilumina o quarto com uma luz aconchegante.
+183|Cômoda
+184|Cabe muita roupa.
+185|Estante
+186|Arrume seus livros favoritos.
+187|Cama
+188|Uma cama fofinha para dormir bem.
+189|Relógio de pé
+190|Tique-taque, vai contando o tempo.
+191|TV
+192|Talvez dê para ver as notícias da ilha... talvez.
+193|Aquário
+194|Um aquário com peixinhos nadando.
+195|Piano
+196|Plim! Faz um som lindo.
+197|Camisa amarela
+198|Sua camisa favorita, que você usa desde que chegou à ilha.
+199|Camisa vermelha
+200|Uma camisa vermelha animada.
+201|Camisa azul
+202|Uma camisa azul da cor do mar.
+203|Camisa listrada
+204|Listras brancas e azul-marinho. Como um marinheiro.
+205|Moletom verde
+206|Com capuz — perfeito para passeios à noite.
+207|Chapéu de palha
+208|Perfeito para dias de sol.
+209|Gorro de tricô
+210|Um gorro de lã quentinho.
+211|Vara de pesca
+212|Use virado para o mar para pescar.
+213|Rede
+214|Use perto de um inseto para pegá-lo.
+215|Vara resistente
+216|Dá mais tempo para puxar depois do "!" e peixes grandes mordem mais.
+217|Rede grande
+218|Alcança insetos mais longe e deixa escapar menos.
+219|Mudar para uma casa
+220|Mude-se da barraca para uma casa espaçosa. Dá para colocar até 20 móveis.
+221|Casa
+222|Miruru
+223|Coelho
+224|Animada
+225|Hoje também estou cheia de energia! Vamos correr juntos!
+226|Dei a volta na ilha toda e agora estou com fome.
+227|Ei, ei, vamos fazer uma competição de caçar insetos? Eu não vou perder!
+228|O ar da manhã é tão gostoso, né?
+229|Se eu pular, sinto que alcanço as nuvens!
+230|Desde que você chegou, a ilha ficou ainda mais divertida!
+231|Gonbee
+232|Urso
+233|Tranquilo
+234|Aaah... com tempo bom me dá sono.
+235|Por que será que o mel é tão gostoso...
+236|Não precisa ter pressa. Na ilha o tempo passa devagar.
+237|Eu estava tirando um cochilo debaixo de uma árvore.
+238|Pescar? Sou bom em esperar.
+239|Com você eu me sinto calmo.
+240|Chocola
+241|Gata
+242|Estilosa
+243|Essa roupa não é nada mal.
+244|O que achou do meu visual hoje?
+245|Me avise quando chegarem roupas novas na loja.
+246|A decoração do quarto mostra o seu gosto.
+247|Tomar chá à beira-mar é meu passatempo favorito.
+248|Você me mostra sua casa um dia?
+249|Hayate
+250|Cachorro
+251|Esportista
+252|Beleza, hoje também vou dar 10 voltas na ilha!
+253|Depois do exercício a comida fica ótima!
+254|Para pegar peixe grande também precisa de braço forte!
+255|Numa corrida ninguém me vence!
+256|Experimente o alongamento da manhã também!
+257|Você está com uma cara ótima! Continue assim!
+258|Penta
+259|Pinguim
+260|Sabichão
+261|Sabia? As libélulas só voam para a frente.
+262|À noite aparecem outros insetos e peixes.
+263|Completar a enciclopédia é divertido, como uma pesquisa.
+264|Eu venho de um lugar frio. Esta ilha é bem quentinha.
+265|Dizem que os vaga-lumes brilham perto de água limpa.
+266|Os atuns só conseguem respirar se continuarem nadando.
+267|Momoko
+268|Porquinha
+269|Gentil
+270|Que bom que você veio de novo hoje.
+271|Não está com fome? Sacuda uma árvore e as frutas caem.
+272|Regar as flores é minha alegria do dia.
+273|Se estiver cansado, não se esforce demais.
+274|Quando todos se dão bem, parece que a ilha também sorri.
+275|Se tiver algum problema, me diga quando quiser.
+276|Maron
+277|Ouriço
+278|Bom dia!
+279|Olá!
+280|Já é fim de tarde.
+281|Boa noite. A ilha também é linda à noite.
+282|{0}/{1} tipos
+283|Fugiu: {0}!
+284|Próximo
+285|Puxe!
+286|Puxar
+287|Entrar
+288|Falar
+289|Pegar
+290|Pescar
+291|Sacudir
+292|É a casa de {0}.
+293|Olhe para o mar e use a vara de pesca
+294|Não há nada por perto
+295|Tome, fique com isto!
+296|Você ganhou: {0}!
+297|Você sacudiu a árvore. Nada caiu.
+298|Sem frutas agora. Volte mais tarde.
+299|Caiu: {0}!
+300|Fugiu...
+301|Tarde demais... fugiu.
+302|Você recolheu a linha
+303|Cedo demais! Fugiu...
+304|Você pescou: {0}!
+305|Você pegou: {0}!
+306|Vende por {0} moedas
+307|Você pegou: {0}!
+308|{0} moedas
+309|Você não tem nada para vender. Pegue peixes e insetos!
+310|Vender todos os peixes, insetos e frutas
+311|No total, {0} moedas!
+312|Vender 1
+313|Comprei {0} por {1} moedas!
+314|Vender tudo
+315|Ferramentas
+316|Você tem
+317|Comprar
+318|Você comprou: {0}!
+319|Móveis
+320|Você tem: {0}
+321|Roupas
+322|Já mudou
+323|Mudança concluída! Aproveite sua casa mais espaçosa.
+324|Peixes, insetos e frutas
+325|Você ainda não tem nada
+326|Colocados em casa: {0}
+327|Para casa
+328|Você ainda não tem móveis. Dá para comprar na loja.
+329|Vestindo
+330|Vestir
+331|Tirar
+332|Segurar
+333|Você usa a ferramenta melhor acima
+334|Móveis colocados {0}/{1}
+335|Colocar móvel
+336|Não há móveis para colocar. Compre na loja ou ganhe dos animais.
+337|Encontrados {0}/{1} tipos
+338|A qualquer hora
+339|Manhã a fim de tarde (5:00–18:00)
+340|Noite (18:00–5:00)
+341|Aparece: {0}
+342|Onde: {0}
+343|Voando
+344|Nas flores
+345|Nos troncos
+346|Na grama
+347|Mar
+348|Preço: {0} moedas
+349|Pegos: {0}
+350|Ainda não encontrado.
+351|🔇 Som DESLIGADO
+352|Compartilhar no X
+353|Compartilhar no LINE
+354|Link copiado
+355|Versão {0}
+356|Acessos {0}

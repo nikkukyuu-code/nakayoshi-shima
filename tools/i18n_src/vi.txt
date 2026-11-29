@@ -1,0 +1,357 @@
+0|Đảo Nakayoshi — Giới thiệu
+1|Đảo Nakayoshi
+2|Hình minh họa Đảo Nakayoshi
+3|🏝 Chơi
+4|Đây là trò chơi gì?
+5|Trò chơi thư thả về cuộc sống trên một hòn đảo nhỏ cùng những người bạn động vật. Chơi được trên điện thoại và máy tính.
+6|Dạo quanh đảo
+7|: Đi bằng cần điều khiển ở góc dưới bên trái, chạm vào màn hình hoặc dùng bàn phím (phím mũi tên / WASD).
+8|Trò chuyện với các con vật
+9|: Sáu con vật sống trên đảo (thỏ, gấu, mèo, chó, chim cánh cụt và heo). Hãy trò chuyện mỗi ngày để thân thiết hơn — đôi khi chúng sẽ tặng quà cho bạn.
+10|Câu cá
+11|: Cầm cần câu, quay mặt ra biển từ bãi cát rồi nhấn nút. Khi phao chìm xuống và hiện "!", hãy kéo ngay.
+12|Bắt côn trùng
+13|: Cầm vợt, lại gần côn trùng rồi nhấn nút. Nếu lại quá gần, nó sẽ bay mất.
+14|Trái cây
+15|: Rung cây táo, cây đào và cây quýt để trái rơi xuống.
+16|Cửa hàng
+17|: Ở cửa hàng của nhím Maron, bán cá, côn trùng và trái cây để kiếm xu, rồi mua dụng cụ, nội thất và quần áo.
+18|Nhà
+19|: Trang trí lều của bạn bằng nội thất. Khi đủ xu, bạn có thể chuyển đến ngôi nhà lớn hơn.
+20|Bách khoa
+21|: Sưu tầm 10 loài cá và 10 loài côn trùng. Một số chỉ xuất hiện vào ban đêm.
+22|Sáng, trưa và tối trên đảo theo đồng hồ của thiết bị. Tất cả nhân vật, hình vẽ và âm thanh đều là bản gốc của trò chơi này.
+23|Lưu và chuyển dữ liệu
+24|Dữ liệu của bạn (xu, vật phẩm, bách khoa, nội thất, quần áo và tình bạn với các con vật) được lưu trong
+25|trình duyệt này
+26|. Dữ liệu có thể bị mất nếu:
+27|bạn không chơi trên Safari của iPhone khoảng 7 ngày
+28|bạn xóa lịch sử trình duyệt hoặc dữ liệu trang web
+29|bạn chơi ở chế độ riêng tư
+30|Trình duyệt và thiết bị khác có dữ liệu riêng. Trước khi đổi điện thoại, hãy dùng
+31|trang chuyển dữ liệu (dùng chung cho mọi trò chơi)
+32|để lấy ID chuyển dữ liệu và ghi lại. Cập nhật không bao giờ xóa dữ liệu.
+33|Cấu trúc thư mục (vị trí các tệp)
+34|├─ index.html          … trang này (giới thiệu)
+35|├─ version.json        … thời điểm phát hành (để kiểm tra cập nhật tự động)
+36|├─ i18n/               … bản dịch 17 ngôn ngữ (i18n.js và một tệp cho mỗi ngôn ngữ)
+37|│   ├─ stamp.py        … ghi thời điểm phát hành (phiên bản)
+38|│   └─ autoupdate.py   … ghi mã cập nhật tự động
+39|└─ game/               … bản thân trò chơi (https://nikkukyuu-code.github.io/nakayoshi-shima/game/)
+40|├─ index.html      … màn hình tiêu đề, đảo, bách khoa, cửa hàng, vật phẩm, nhà và cách chơi
+41|├─ css/style.css   … giao diện (bố cục rộng bằng điện thoại)
+42|├─ js/data.js      … dữ liệu cá, côn trùng, trái cây, nội thất, quần áo, dụng cụ, con vật và thời điểm phát hành
+43|├─ js/art.js       … đồ họa (hình gốc vẽ trên canvas)
+44|├─ js/save.js      … lưu dữ liệu (cơ chế không bao giờ giảm)
+45|├─ js/meta.js      … hiển thị phiên bản và bộ đếm truy cập
+46|├─ js/sound.js     … hiệu ứng âm thanh
+47|├─ js/game.js      … logic trò chơi (đi bộ, trò chuyện, câu cá, bắt côn trùng, cửa hàng, nhà)
+48|└─ assets/         … thư mục hình ảnh (trống vì chương trình tự vẽ mọi thứ)
+49|Dữ liệu đã lưu (localStorage)
+50|Nội dung
+51|Xu (tổng kiếm được / đã tiêu), vật phẩm, bách khoa, dụng cụ, quần áo, bố trí nội thất, tình bạn với con vật, cây ăn quả
+52|Bản sao lưu của dữ liệu trên (lưu cùng mỗi lần)
+53|Cài đặt (bật/tắt âm thanh)
+54|Phiên bản (thời điểm phát hành):
+55|Chơi
+56|Danh sách trò chơi (trang chủ)
+57|Chuyển dữ liệu
+58|Free Game Mugen
+59|Trò chơi trình duyệt "Đảo Nakayoshi" — bạn cũng có thể chơi các trò khác tại đây
+60|📤 Chia sẻ
+61|🔊 Âm thanh BẬT
+62|Đảo Nakayoshi
+63|∅
+64|🏝 Chơi
+65|📖 Bách khoa
+66|0/20 loài
+67|🛒 Cửa hàng
+68|Bán / Mua
+69|❓ Cách chơi
+70|🔄 Chuyển dữ liệu
+71|Điện thoại mới / chuyển dữ liệu
+72|⚠ Dữ liệu có thể bị mất:
+73|· nếu không chơi trên Safari của iPhone khoảng 7 ngày
+74|· nếu xóa lịch sử trình duyệt hoặc dữ liệu trang web
+75|· nếu chơi ở chế độ riêng tư
+76|* Dữ liệu chỉ được lưu trong trình duyệt này (tách biệt với trình duyệt/thiết bị khác).
+77|Trước khi đổi điện thoại, hãy lấy ID ở "Chuyển dữ liệu" và ghi lại (dùng chung cho mọi trò chơi — khôi phục chỉ với ID và một con số).
+78|Đến trang chuyển dữ liệu ›
+79|Phiên bản —
+80|Lượt truy cập —
+81|Về trò chơi này (trang giới thiệu)
+82|Danh sách trò chơi
+83|Menu
+84|Di chuyển
+85|Tay không
+86|Đổi
+87|Xem
+88|Dừng
+89|◀ Quay lại
+90|🐟 Cá
+91|🦋 Côn trùng
+92|Về menu
+93|Chào mừng! Đây là cửa hàng của Maron.
+94|xu
+95|💰 Bán
+96|🛍 Mua
+97|Vật phẩm
+98|Lều
+99|Chạm vào ô để đặt nội thất. Chạm vào nội thất đã đặt để cất đi.
+100|Mua "Chuyển đến nhà" ở cửa hàng để có phòng rộng hơn.
+101|Cách chơi
+102|: Trượt ngón tay trên cần điều khiển góc dưới bên trái, chạm vào nơi muốn đến hoặc dùng phím mũi tên / WASD.
+103|: Nút lớn ở góc dưới bên phải (Space / Enter) để trò chuyện hoặc xem thứ ở gần. Chữ trên nút thay đổi theo việc bạn có thể làm.
+104|: Nút "Đổi" (phím Q) chuyển giữa tay không, cần câu và vợt.
+105|Câu cá
+106|: Cầm cần câu, quay mặt ra biển từ bãi cát rồi nhấn nút. Nếu phao chỉ rung nhẹ thì chờ. Khi phao chìm và hiện "!", hãy nhấn ngay.
+107|: Cầm vợt, lại gần côn trùng rồi nhấn nút. Nếu cứ đi tiếp và lại quá gần, nó sẽ bay mất.
+108|: Nhấn nút trước cây có trái để rung cây. Đi qua trái rơi để nhặt. Trái mọc lại sau khoảng 4 giờ.
+109|Các con vật
+110|: Sáu con vật sống trên đảo. Hãy trò chuyện mỗi ngày để thân thiết hơn — đôi khi chúng sẽ tặng quà cho bạn.
+111|: Bán cá, côn trùng và trái cây để kiếm xu, rồi mua dụng cụ, nội thất và quần áo.
+112|: Vào lều để tự do sắp xếp nội thất đã mua. Khi tiết kiệm đủ, bạn có thể chuyển đến ngôi nhà lớn hơn.
+113|Sáng và tối
+114|: Giờ trên đảo giống đồng hồ của bạn. Một số cá và côn trùng chỉ xuất hiện vào ban đêm.
+115|: Cá và côn trùng bắt được sẽ được ghi lại. Tổng cộng 20 loài.
+116|Dữ liệu được lưu tự động. Mở vật phẩm, bách khoa và nhà từ menu (☰ / phím Esc).
+117|🎒 Vật phẩm
+118|🏠 Nhà
+119|🏁 Về tiêu đề
+120|▶ Tiếp tục
+121|Chào mừng đến Đảo Nakayoshi!
+122|Xin chào! Tôi là Maron ở cửa hàng. Đây là món quà nhỏ mừng bạn bắt đầu cuộc sống trên đảo.
+123|Bạn nhận được cần câu, vợt và 300 xu!
+124|Hãy trò chuyện với các con vật, bắt cá và côn trùng, và sống thong thả nhé.
+125|Bắt đầu
+126|Bạn muốn đặt nội thất nào?
+127|Cá mòi
+128|Loài cá nhỏ bơi theo đàn. Vảy bạc lấp lánh.
+129|Cá sòng
+130|Dọc thân có một hàng vảy cứng và sắc.
+131|Cá bơn
+132|Cá dẹt nằm im dưới đáy biển. Hai mắt nằm cùng một bên.
+133|Cá vược
+134|"Cá thăng tiến" có tên gọi thay đổi khi lớn lên.
+135|Cá nóc
+136|Khi tức giận, nó phồng bụng tròn vo.
+137|Bạch tuộc
+138|Bám vào đá bằng tám xúc tu và phun mực để chạy trốn.
+139|Cá tráp đỏ
+140|Loài cá đỏ mang lại may mắn, thường ăn vào ngày lễ.
+141|Cá ngừ vằn
+142|Bơi rất nhanh. Nguyên liệu cho nước dùng thơm ngon.
+143|Cá ngừ
+144|Vận động viên chạy nhanh của biển — chỉ thở được khi bơi liên tục.
+145|Cá mái chèo
+146|Thân dài màu bạc với vây đỏ. Loài cá biển sâu rất hiếm gặp.
+147|Bướm cải
+148|Loài bướm cánh trắng. Rất thích ruộng bắp cải.
+149|Bướm phượng
+150|Loài bướm lớn với hoa văn đen vàng đẹp mắt.
+151|Ong mật
+152|Chăm chỉ hút mật hoa và mang về tổ.
+153|Bọ rùa
+154|Màu đỏ chấm đen. Người ta nói nó mang lại may mắn.
+155|Chuồn chuồn
+156|Chỉ bay về phía trước nên còn được gọi là "côn trùng chiến thắng".
+157|Ve sầu
+158|Kêu to trên cây mùa hè: miin, miin.
+159|Dế chuông
+160|Côn trùng mùa thu có tiếng kêu tuyệt đẹp: riin, riin.
+161|Đom đóm
+162|Côn trùng có đuôi phát sáng. Sống gần nguồn nước sạch.
+163|Bọ hung tê giác
+164|Vua côn trùng, tự hào với chiếc sừng lớn.
+165|Bọ kìm
+166|Bám vào cây bằng đôi hàm lớn. Rất được yêu thích.
+167|Táo
+168|Chua ngọt và giòn tan.
+169|Đào
+170|Mềm và rất ngọt.
+171|Quýt
+172|Thơm lừng khi bóc vỏ.
+173|Ghế gỗ
+174|Một chiếc ghế gỗ đơn giản.
+175|Bàn tròn
+176|Bàn tròn để mọi người quây quần.
+177|Thảm tròn
+178|Tấm thảm mềm mại. Ngồi lên thật ấm áp.
+179|Chậu cây cảnh
+180|Chút sắc xanh làm căn phòng tươi tắn.
+181|Đèn
+182|Chiếu sáng căn phòng bằng ánh sáng ấm áp.
+183|Tủ ngăn kéo
+184|Đựng được rất nhiều quần áo.
+185|Giá sách
+186|Xếp những cuốn sách yêu thích.
+187|Giường
+188|Chiếc giường êm ái cho giấc ngủ ngon.
+189|Đồng hồ quả lắc
+190|Tích tắc, đếm thời gian.
+191|Tivi
+192|Có lẽ sẽ chiếu tin tức của đảo… có lẽ.
+193|Bể cá
+194|Bể có những chú cá nhỏ bơi lội.
+195|Đàn piano
+196|Tinh! Âm thanh thật hay.
+197|Áo sơ mi vàng
+198|Chiếc áo yêu thích bạn mặc từ khi đến đảo.
+199|Áo sơ mi đỏ
+200|Chiếc áo đỏ rực rỡ.
+201|Áo sơ mi xanh
+202|Chiếc áo xanh màu biển.
+203|Áo kẻ sọc
+204|Sọc trắng và xanh navy. Như một thủy thủ.
+205|Áo hoodie xanh lá
+206|Có mũ trùm — hợp cho những buổi dạo chiều.
+207|Mũ rơm
+208|Thích hợp cho ngày nắng.
+209|Mũ len
+210|Chiếc mũ len ấm áp.
+211|Cần câu
+212|Dùng khi quay mặt ra biển để câu cá.
+213|Vợt bắt côn trùng
+214|Dùng gần côn trùng để bắt.
+215|Cần câu chắc chắn
+216|Có nhiều thời gian kéo hơn sau "!", và cá lớn cắn câu thường hơn.
+217|Vợt lớn
+218|Với tới côn trùng ở xa hơn và ít để sổng hơn.
+219|Chuyển đến nhà
+220|Chuyển từ lều sang ngôi nhà rộng rãi. Đặt được tới 20 món nội thất.
+221|Nhà
+222|Miruru
+223|Thỏ
+224|Năng động
+225|Hôm nay cũng tràn đầy năng lượng! Cùng chạy nào!
+226|Chạy một vòng quanh đảo xong đói bụng quá.
+227|Này này, thi bắt côn trùng không? Mình không thua đâu!
+228|Không khí buổi sáng dễ chịu ghê!
+229|Nhảy lên là cảm giác chạm được mây luôn!
+230|Từ khi bạn đến, hòn đảo vui hơn hẳn!
+231|Gonbee
+232|Gấu
+233|Thong thả
+234|Haa… trời đẹp là buồn ngủ ghê.
+235|Sao mật ong lại ngon thế nhỉ…
+236|Không cần vội. Trên đảo thời gian trôi chậm lắm.
+237|Lúc nãy mình ngủ trưa dưới gốc cây.
+238|Câu cá à? Mình giỏi chờ đợi lắm.
+239|Ở bên bạn mình thấy bình yên.
+240|Chocola
+241|Mèo
+242|Sành điệu
+243|Bộ đồ đó cũng không tệ đâu.
+244|Phong cách hôm nay của mình thế nào?
+245|Khi cửa hàng có quần áo mới thì báo mình nhé.
+246|Cách bày trí phòng thể hiện gu thẩm mỹ.
+247|Uống trà bên bờ biển là niềm vui của mình.
+248|Hôm nào cho mình xem nhà bạn nhé?
+249|Hayate
+250|Chó
+251|Thể thao
+252|Nào, hôm nay cũng chạy 10 vòng quanh đảo!
+253|Vận động xong ăn gì cũng ngon!
+254|Muốn câu cá lớn thì cũng cần cánh tay khỏe!
+255|Chạy đua thì mình không thua ai đâu!
+256|Bạn cũng thử giãn cơ buổi sáng đi!
+257|Trông bạn khí thế lắm! Cứ thế nhé!
+258|Penta
+259|Chim cánh cụt
+260|Thông thái
+261|Bạn biết không? Chuồn chuồn chỉ bay về phía trước.
+262|Ban đêm sẽ có côn trùng và cá khác xuất hiện.
+263|Hoàn thành bách khoa vui như làm nghiên cứu vậy.
+264|Mình đến từ xứ lạnh. Hòn đảo này ấm áp quá.
+265|Nghe nói đom đóm phát sáng gần nguồn nước sạch.
+266|Cá ngừ chỉ thở được khi bơi liên tục.
+267|Momoko
+268|Heo
+269|Hiền lành
+270|Vui quá, hôm nay bạn lại đến.
+271|Bạn không đói sao? Rung cây là trái rơi xuống đó.
+272|Tưới hoa là niềm vui mỗi ngày của mình.
+273|Mệt thì đừng cố quá nhé.
+274|Khi mọi người hòa thuận, hòn đảo như cũng mỉm cười.
+275|Có chuyện gì cứ nói với mình bất cứ lúc nào nhé.
+276|Maron
+277|Nhím
+278|Chào buổi sáng!
+279|Xin chào!
+280|Đã chiều tối rồi nhỉ.
+281|Chào buổi tối. Hòn đảo về đêm cũng đẹp lắm.
+282|{0}/{1} loài
+283|{0} đã chạy mất!
+284|Tiếp
+285|Kéo!
+286|Kéo
+287|Vào
+288|Nói chuyện
+289|Bắt
+290|Câu
+291|Rung
+292|Đây là nhà của {0}.
+293|Quay mặt ra biển rồi dùng cần câu
+294|Gần đây không có gì
+295|Đây, tặng bạn nè!
+296|Bạn nhận được {0}!
+297|Đã rung cây. Không có gì rơi xuống.
+298|Hiện chưa có trái. Lát nữa quay lại nhé.
+299|{0} rơi xuống!
+300|Chạy mất rồi…
+301|Muộn rồi… chạy mất.
+302|Đã thu dây câu
+303|Sớm quá! Chạy mất rồi…
+304|Câu được {0}!
+305|Bắt được {0}!
+306|Bán được {0} xu
+307|Nhặt được {0}!
+308|{0} xu
+309|Không có gì để bán. Hãy đi bắt cá và côn trùng!
+310|Bán hết cá, côn trùng và trái cây
+311|Tổng cộng {0} xu!
+312|Bán 1
+313|Mình mua {0} với giá {1} xu!
+314|Bán hết
+315|Dụng cụ
+316|Đã có
+317|Mua
+318|Đã mua {0}!
+319|Nội thất
+320|Đang có: {0}
+321|Quần áo
+322|Đã chuyển
+323|Chuyển nhà xong! Hãy tận hưởng ngôi nhà rộng hơn.
+324|Cá, côn trùng & trái cây
+325|Chưa có gì
+326|Đặt trong nhà: {0}
+327|Trong nhà
+328|Chưa có nội thất. Có thể mua ở cửa hàng.
+329|Đang mặc
+330|Mặc
+331|Cởi
+332|Cầm
+333|Bạn đang dùng dụng cụ tốt hơn ở trên
+334|Nội thất đã đặt {0}/{1}
+335|Đặt nội thất
+336|Không có nội thất để đặt. Mua ở cửa hàng hoặc nhận từ các con vật.
+337|Đã tìm thấy {0}/{1} loài
+338|Mọi lúc
+339|Sáng–chiều (5:00–18:00)
+340|Đêm (18:00–5:00)
+341|Xuất hiện: {0}
+342|Nơi: {0}
+343|Đang bay
+344|Trên hoa
+345|Trên thân cây
+346|Trong cỏ
+347|Biển
+348|Giá: {0} xu
+349|Đã bắt: {0}
+350|Chưa tìm thấy.
+351|🔇 Âm thanh TẮT
+352|Chia sẻ lên X
+353|Chia sẻ lên LINE
+354|Đã sao chép liên kết
+355|Phiên bản {0}
+356|Lượt truy cập {0}

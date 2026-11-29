@@ -1,0 +1,357 @@
+0|Isola Nakayoshi — Informazioni
+1|Isola Nakayoshi
+2|Illustrazione dell'Isola Nakayoshi
+3|🏝 Gioca
+4|Che tipo di gioco è?
+5|Un gioco rilassante sulla vita in una piccola isola con amici animali. Si gioca su smartphone e computer.
+6|Passeggia sull'isola
+7|: Cammina con il pad in basso a sinistra, toccando lo schermo o con la tastiera (frecce / WASD).
+8|Parla con gli animali
+9|: Sull'isola vivono sei animali (coniglio, orso, gatto, cane, pinguino e maialino). Parla con loro ogni giorno per diventare amici: a volte ti fanno dei regali.
+10|Pesca
+11|: Prendi la canna, guarda il mare dalla spiaggia e premi il pulsante. Quando il galleggiante affonda e compare «!», tira subito.
+12|Caccia agli insetti
+13|: Prendi il retino, avvicinati a un insetto e premi il pulsante. Se ti avvicini troppo, vola via.
+14|Frutta
+15|: Scuoti meli, peschi e mandarini e la frutta cadrà.
+16|Negozio
+17|: Nel negozio della riccia Maron vendi pesci, insetti e frutta per risparmiare monete e compra attrezzi, mobili e vestiti.
+18|Casa
+19|: Arreda la tua tenda con i mobili. Quando avrai abbastanza monete, potrai trasferirti in una casa più grande.
+20|Enciclopedia
+21|: Raccogli 10 tipi di pesci e 10 tipi di insetti. Alcuni compaiono solo di notte.
+22|Mattina, giorno e notte sull'isola seguono l'orologio del tuo dispositivo. Tutti i personaggi, i disegni e i suoni sono originali di questo gioco.
+23|Salvataggio e trasferimento dei dati
+24|I tuoi dati (monete, oggetti, enciclopedia, mobili, vestiti e amicizia con gli animali) sono salvati in
+25|questo browser
+26|. Possono andare persi se:
+27|non giochi su Safari con l'iPhone per circa 7 giorni
+28|cancelli la cronologia del browser o i dati del sito
+29|giochi in modalità privata
+30|Altri browser e dispositivi hanno dati separati. Prima di cambiare telefono, usa la
+31|pagina di trasferimento (comune a tutti i giochi)
+32|per ottenere un ID di trasferimento e annotalo. Gli aggiornamenti non cancellano mai i dati.
+33|Struttura delle cartelle (dove sono i file)
+34|├─ index.html          … questa pagina (informazioni)
+35|├─ version.json        … data e ora di pubblicazione (per il controllo dell'aggiornamento automatico)
+36|├─ i18n/               … traduzioni in 17 lingue (i18n.js e un file per lingua)
+37|│   ├─ stamp.py        … scrive data e ora di pubblicazione (versione)
+38|│   └─ autoupdate.py   … scrive il codice di aggiornamento automatico
+39|└─ game/               … il gioco vero e proprio (https://nikkukyuu-code.github.io/nakayoshi-shima/game/)
+40|├─ index.html      … schermate titolo, isola, enciclopedia, negozio, oggetti, casa e istruzioni
+41|├─ css/style.css   … aspetto (layout a larghezza smartphone)
+42|├─ js/data.js      … dati di pesci, insetti, frutta, mobili, vestiti, attrezzi e animali, più la data di pubblicazione
+43|├─ js/art.js       … grafica (disegni originali su canvas)
+44|├─ js/save.js      … salvataggio dei dati (un sistema in cui nulla diminuisce)
+45|├─ js/meta.js      … versione e contatore di accessi
+46|├─ js/sound.js     … effetti sonori
+47|├─ js/game.js      … logica di gioco (camminare, parlare, pescare, cacciare insetti, negozio, casa)
+48|└─ assets/         … cartella immagini (vuota, perché il programma disegna tutto)
+49|Dati salvati (localStorage)
+50|Contenuto
+51|Monete (totale guadagnato / speso), oggetti, enciclopedia, attrezzi, vestiti, disposizione dei mobili, amicizia con gli animali, alberi da frutto
+52|Copia di backup dei dati sopra (salvata insieme ogni volta)
+53|Impostazioni (audio sì/no)
+54|Versione (data di pubblicazione):
+55|Gioca
+56|Elenco giochi (pagina principale)
+57|Trasferimento
+58|Free Game Mugen
+59|Gioco per browser «Isola Nakayoshi»: qui puoi giocare anche ad altri giochi
+60|📤 Condividi
+61|🔊 Audio SÌ
+62|Isola Nakayoshi
+63|∅
+64|🏝 Gioca
+65|📖 Enciclopedia
+66|0/20 specie
+67|🛒 Negozio
+68|Vendi / Compra
+69|❓ Come giocare
+70|🔄 Trasferimento
+71|Nuovo telefono / sposta dati
+72|⚠ I tuoi dati possono andare persi:
+73|· se non giochi su Safari con l'iPhone per circa 7 giorni
+74|· se cancelli la cronologia del browser o i dati del sito
+75|· se giochi in modalità privata
+76|* I dati sono salvati solo in questo browser (separati da altri browser/dispositivi).
+77|Prima di cambiare telefono, ottieni un ID in «Trasferimento» e annotalo (comune a tutti i giochi: si recupera solo con ID e un numero).
+78|Vai alla pagina di trasferimento ›
+79|Versione —
+80|Accessi —
+81|Informazioni sul gioco (pagina informativa)
+82|Elenco giochi
+83|Menu
+84|Muoviti
+85|Mani libere
+86|Cambia
+87|Esamina
+88|Smetti
+89|◀ Indietro
+90|🐟 Pesci
+91|🦋 Insetti
+92|Al menu
+93|Benvenuto! Questo è il negozio di Maron.
+94|monete
+95|💰 Vendi
+96|🛍 Compra
+97|Oggetti
+98|Tenda
+99|Tocca una casella per mettere un mobile. Tocca un mobile messo per riporlo.
+100|Compra «Trasferirsi in una casa» al negozio per avere una stanza più grande.
+101|Come giocare
+102|: Fai scorrere il dito sul pad in basso a sinistra, tocca dove vuoi andare o usa le frecce / WASD.
+103|: Con il grande pulsante in basso a destra (Spazio / Invio) parli con ciò che è vicino o lo esamini. La scritta cambia in base a cosa puoi fare.
+104|: Il pulsante «Cambia» (tasto Q) passa tra mani libere, canna da pesca e retino.
+105|Pesca
+106|: Prendi la canna, guarda il mare dalla spiaggia e premi il pulsante. Se il galleggiante si muove appena, aspetta. Quando affonda e compare «!», premi subito.
+107|: Prendi il retino, avvicinati a un insetto e premi il pulsante. Se continui a camminare e ti avvicini troppo, vola via.
+108|: Premi il pulsante davanti a un albero con frutti per scuoterlo. Cammina sulla frutta caduta per raccoglierla. Ricresce in circa 4 ore.
+109|Animali
+110|: Sull'isola vivono sei animali. Parla con loro ogni giorno per diventare amici: a volte ti fanno dei regali.
+111|: Vendi pesci, insetti e frutta per risparmiare monete e compra attrezzi, mobili e vestiti.
+112|: Entra nella tua tenda per sistemare i mobili comprati dove vuoi. Quando avrai risparmiato abbastanza, potrai trasferirti in una casa più grande.
+113|Mattina e notte
+114|: L'ora dell'isola è quella del tuo orologio. Alcuni pesci e insetti compaiono solo di notte.
+115|: I pesci e gli insetti catturati vengono registrati. 20 specie in tutto.
+116|I dati vengono salvati automaticamente. Apri oggetti, enciclopedia e casa dal menu (☰ / tasto Esc).
+117|🎒 Oggetti
+118|🏠 Casa
+119|🏁 Al titolo
+120|▶ Continua
+121|Benvenuto sull'Isola Nakayoshi!
+122|Ciao! Sono Maron del negozio. Ecco un piccolo regalo per festeggiare la tua vita sull'isola.
+123|Hai ricevuto una canna da pesca, un retino e 300 monete!
+124|Parla con gli animali, cattura pesci e insetti e vivi con calma.
+125|Inizia
+126|Quale mobile vuoi mettere?
+127|Sardina
+128|Un pesciolino che nuota in banchi. Le sue squame argentate luccicano.
+129|Sugarello
+130|Lungo il fianco ha una fila di squame dure e spinose.
+131|Passera
+132|Un pesce piatto che resta immobile sul fondale. Ha entrambi gli occhi sullo stesso lato.
+133|Spigola
+134|Un «pesce della promozione» il cui nome cambia man mano che cresce.
+135|Pesce palla
+136|Quando si arrabbia gonfia la pancia e diventa tondo tondo.
+137|Polpo
+138|Si aggrappa agli scogli con otto tentacoli e fugge spruzzando inchiostro.
+139|Pagro
+140|Un pesce rosso portafortuna, mangiato spesso nei giorni di festa.
+141|Tonnetto striato
+142|Nuota velocissimo. È la base di un brodo delizioso.
+143|Tonno
+144|Il velocista del mare: respira solo se continua a nuotare.
+145|Re di aringhe
+146|Lungo corpo argentato con pinne rosse. Un pesce degli abissi che si vede molto raramente.
+147|Cavolaia
+148|Una farfalla dalle ali bianche. Adora i campi di cavoli.
+149|Macaone
+150|Una grande farfalla con un bel disegno nero e giallo.
+151|Ape
+152|Una gran lavoratrice che raccoglie il nettare e lo porta all'alveare.
+153|Coccinella
+154|Rossa a pois neri. Si dice che porti fortuna.
+155|Libellula
+156|Vola solo in avanti, per questo è chiamata anche «insetto della vittoria».
+157|Cicala
+158|Canta forte sugli alberi d'estate: miiin, miiin.
+159|Grillo campanello
+160|Un insetto autunnale dal canto bellissimo: riiin, riiin.
+161|Lucciola
+162|Un insetto con la coda luminosa. Vive vicino all'acqua pulita.
+163|Scarabeo rinoceronte
+164|Il re degli insetti, fiero del suo grande corno.
+165|Cervo volante
+166|Si aggrappa agli alberi con le grandi mandibole. Molto amato.
+167|Mela
+168|Agrodolce e croccante.
+169|Pesca
+170|Morbida e dolcissima.
+171|Mandarino
+172|Profuma di buono quando lo sbucci.
+173|Sedia di legno
+174|Una semplice sedia di legno.
+175|Tavolo rotondo
+176|Un tavolo rotondo dove stare tutti insieme.
+177|Tappeto rotondo
+178|Un tappeto soffice. Sederci sopra è caldo.
+179|Pianta da interno
+180|Un po' di verde rende viva la stanza.
+181|Lampada
+182|Illumina la stanza con una luce calda.
+183|Cassettiera
+184|Ci stanno tanti vestiti.
+185|Libreria
+186|Metti in fila i tuoi libri preferiti.
+187|Letto
+188|Un letto soffice per dormire profondamente.
+189|Orologio a pendolo
+190|Tic-tac, scandisce il tempo.
+191|TV
+192|Forse si vedono le notizie dell'isola... forse.
+193|Acquario
+194|Una vasca con pesciolini che nuotano.
+195|Pianoforte
+196|Plin! Ha un suono bellissimo.
+197|Camicia gialla
+198|La tua camicia preferita, che indossi da quando sei arrivato sull'isola.
+199|Camicia rossa
+200|Un'allegra camicia rossa.
+201|Camicia blu
+202|Una camicia blu come il mare.
+203|Maglia a righe
+204|Righe bianche e blu navy. Come un marinaio.
+205|Felpa verde
+206|Con cappuccio: perfetta per le passeggiate serali.
+207|Cappello di paglia
+208|Perfetto per le giornate di sole.
+209|Berretto di lana
+210|Un caldo berretto di lana.
+211|Canna da pesca
+212|Usala rivolto verso il mare per pescare.
+213|Retino
+214|Usalo vicino a un insetto per catturarlo.
+215|Canna robusta
+216|Più tempo per tirare dopo il «!» e i pesci grandi abboccano più spesso.
+217|Retino grande
+218|Raggiunge insetti più lontani e ne lascia scappare meno.
+219|Trasferirsi in una casa
+220|Passa dalla tenda a una casa spaziosa. Puoi mettere fino a 20 mobili.
+221|Casa
+222|Miruru
+223|Coniglio
+224|Vivace
+225|Anche oggi piena di energia! Corriamo insieme!
+226|Ho fatto il giro dell'isola e ora ho fame.
+227|Ehi, ehi, facciamo una gara di caccia agli insetti? Non perderò!
+228|L'aria del mattino è bellissima, vero?
+229|Se salto, mi sembra di poter toccare le nuvole!
+230|Da quando sei arrivato, l'isola è ancora più divertente!
+231|Gonbee
+232|Orso
+233|Pigro
+234|Aaah... col bel tempo mi viene sonno.
+235|Chissà perché il miele è così buono...
+236|Non c'è fretta. Sull'isola il tempo scorre piano.
+237|Stavo facendo un pisolino sotto un albero.
+238|La pesca? Sono bravo ad aspettare.
+239|Con te mi sento tranquillo.
+240|Chocola
+241|Gatta
+242|Alla moda
+243|Quei vestiti non sono affatto male.
+244|Che ne dici del mio look di oggi?
+245|Dimmi quando arrivano vestiti nuovi al negozio.
+246|L'arredamento di una stanza rivela il gusto.
+247|Prendere il tè in riva al mare è il mio piacere.
+248|Un giorno mi mostrerai casa tua?
+249|Hayate
+250|Cane
+251|Sportivo
+252|Forza, anche oggi faccio 10 giri dell'isola!
+253|Dopo l'allenamento il cibo è buonissimo!
+254|Per pescare pesci grandi servono anche braccia forti!
+255|Nella corsa nessuno mi batte!
+256|Prova anche tu lo stretching mattutino!
+257|Hai proprio una bella faccia! Continua così!
+258|Penta
+259|Pinguino
+260|Sapientone
+261|Lo sapevi? Le libellule volano solo in avanti.
+262|Di notte escono insetti e pesci diversi.
+263|Completare l'enciclopedia è divertente, come una ricerca.
+264|Vengo da un posto freddo. Quest'isola è bella calda.
+265|Dicono che le lucciole brillino vicino all'acqua pulita.
+266|I tonni respirano solo se continuano a nuotare.
+267|Momoko
+268|Maialina
+269|Gentile
+270|Che bello che sei tornato anche oggi.
+271|Non hai fame? Scuoti un albero e cadrà la frutta.
+272|Annaffiare i fiori è la mia gioia quotidiana.
+273|Se sei stanco, non esagerare.
+274|Quando tutti vanno d'accordo, sembra che anche l'isola sorrida.
+275|Se hai qualche problema, dimmelo quando vuoi.
+276|Maron
+277|Riccio
+278|Buongiorno!
+279|Ciao!
+280|È già sera.
+281|Buonasera. L'isola è bella anche di notte.
+282|{0}/{1} specie
+283|È scappato: {0}!
+284|Avanti
+285|Tira!
+286|Tira
+287|Entra
+288|Parla
+289|Cattura
+290|Pesca
+291|Scuoti
+292|È la casa di {0}.
+293|Guarda verso il mare e usa la canna
+294|Non c'è niente qui vicino
+295|Tieni, prendi questo!
+296|Hai ricevuto: {0}!
+297|Hai scosso l'albero. Non è caduto niente.
+298|Niente frutta per ora. Torna più tardi.
+299|È caduto: {0}!
+300|È scappato...
+301|Troppo tardi... è scappato.
+302|Hai ritirato la lenza
+303|Troppo presto! È scappato...
+304|Hai pescato: {0}!
+305|Hai catturato: {0}!
+306|Si vende a {0} monete
+307|Raccolto: {0}!
+308|{0} monete
+309|Non hai niente da vendere. Cattura pesci e insetti!
+310|Vendi tutti i pesci, insetti e frutta
+311|In tutto {0} monete!
+312|Vendi 1
+313|Ti compro {0} per {1} monete!
+314|Vendi tutto
+315|Attrezzi
+316|Già tuo
+317|Compra
+318|Hai comprato: {0}!
+319|Mobili
+320|Posseduti: {0}
+321|Vestiti
+322|Già trasferito
+323|Trasloco completato! Goditi la tua casa più spaziosa.
+324|Pesci, insetti e frutta
+325|Non hai ancora niente
+326|Messi in casa: {0}
+327|A casa
+328|Non hai ancora mobili. Puoi comprarli al negozio.
+329|Indossato
+330|Indossa
+331|Togli
+332|Tieni
+333|Stai usando l'attrezzo migliore qui sopra
+334|Mobili messi {0}/{1}
+335|Metti un mobile
+336|Nessun mobile da mettere. Compralo al negozio o ricevilo dagli animali.
+337|Trovati {0}/{1} specie
+338|Sempre
+339|Mattina–sera (5:00–18:00)
+340|Notte (18:00–5:00)
+341|Compare: {0}
+342|Dove: {0}
+343|In volo
+344|Sui fiori
+345|Sui tronchi
+346|Nell'erba
+347|Mare
+348|Prezzo: {0} monete
+349|Catturati: {0}
+350|Non ancora trovato.
+351|🔇 Audio NO
+352|Condividi su X
+353|Condividi su LINE
+354|Link copiato
+355|Versione {0}
+356|Accessi {0}

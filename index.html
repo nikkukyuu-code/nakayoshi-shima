@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8" />
+<!--nk-autoupdate--><script>
+/* 自動更新: 新しい版が公開されたら、安全なとき（タイトル画面など・試合中でない）だけ自動で読み込み直す。記録(localStorage)には触れない。 */
+(function () {
+  var PAGE_LABEL = '2026-11-29 20:27:43';
+  var URL = '/nakayoshi-shima/version.json', KEY = 'nkReloadFor:nakayoshi-shima-top', EVERY = 0;
+  function safe() { try { return !!(true); } catch (e) { return false; } }
+  var busy = false;
+  function check() {
+    if (busy || document.visibilityState === 'hidden' || !safe()) return;
+    busy = true;
+    fetch(URL + '?_=' + Date.now(), { cache: 'no-store' }).then(function (r) { return r.ok ? r.json() : null; }).then(function (d) {
+      busy = false;
+      var v = d && d.label;
+      if (!v || v === PAGE_LABEL || !safe()) return;
+      try { if (sessionStorage.getItem(KEY) === v) return; sessionStorage.setItem(KEY, v); } catch (e) { return; }
+      var q = location.search.replace(/^\?/, '').split('&').filter(function (s) { return s && s.indexOf('r=') !== 0; }); q.push('r=' + String(v).replace(/[^0-9]/g, '')); location.replace(location.pathname + '?' + q.join('&') + location.hash);
+    }).catch(function () { busy = false; });
+  }
+  window.__nkCheckUpdate = check;
+  function start() { setTimeout(check, 1500); if (EVERY > 0) setInterval(check, EVERY * 1000); }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start); else start();
+  document.addEventListener('visibilitychange', function () { if (document.visibilityState === 'visible') check(); });
+  window.addEventListener('pageshow', function (e) { if (e.persisted) check(); });
+})();
+</script><!--/nk-autoupdate-->
+<script>window.NK_I18N_CFG={"base": "", "anchors": [["h1", "prepend"]]};</script><script src="i18n/i18n.js?v=20261129202743"></script>
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>なかよし島 — 説明ページ</title>
+<meta name="description" content="どうぶつたちとくらす島のブラウザゲーム「なかよし島」の説明ページ。遊び方とフォルダ構成。" />
+<link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: "Hiragino Maru Gothic ProN", "Hiragino Sans", "Noto Sans JP", "Yu Gothic", system-ui, sans-serif; color: #3b2f22; line-height: 1.7;
+    background: #bfe9f0 radial-gradient(900px 600px at 50% 0%, #e8fbff, #8fd3e3 75%); }
+  main { max-width: 680px; margin: 0 auto; padding: 22px 16px 48px; background: rgba(255,250,240,.92); min-height: 100vh; }
+  h1 { margin: 10px 0 10px; font-size: 1.9rem; color: #2f8fb0; text-align: center; text-shadow: 0 3px 0 #fff; direction: ltr; }
+  .hero { width: 100%; height: auto; aspect-ratio: 16 / 7; border-radius: 16px; border: 3px solid #fff; display: block; box-shadow: 0 6px 16px rgba(0,80,110,.2); background: #7fd3e8; }
+  .play { display: block; margin: 16px 0; padding: 16px; border-radius: 16px; text-align: center; font-size: 1.3rem; font-weight: 900; text-decoration: none; color: #3f2a10; background: linear-gradient(180deg, #ffe9a8, #ffc857); box-shadow: 0 5px 0 #d9952b; }
+  h2 { margin: 26px 0 8px; font-size: 1.1rem; color: #b5651d; border-bottom: 2px dashed #f1d7a6; padding-bottom: 4px; }
+  ol, ul { padding-left: 1.3em; } li { margin: 3px 0; }
+  table { width: 100%; border-collapse: collapse; font-size: .88rem; }
+  td, th { border: 1px solid #ecd9b8; padding: 6px 8px; vertical-align: top; text-align: start; }
+  th { background: #fff1d6; }
+  code { font-family: ui-monospace, Menlo, Consolas, monospace; font-size: .85em; color: #1b6f99; word-break: break-all; }
+  pre { white-space: pre-wrap; overflow-wrap: anywhere; padding: 10px 12px; border-radius: 10px; background: #2b3a44; color: #e6f4ff; font-size: .8rem; line-height: 1.5; direction: ltr; text-align: left; }
+  .note { padding: 10px 12px; border-radius: 12px; border: 2px solid #ffb020; background: #fff6df; font-size: .9rem; }
+  .note a, footer a { color: #1b7fb0; }
+  footer { margin-top: 30px; text-align: center; font-size: .82rem; color: #7a6a55; }
+  html[lang="ar"] main { direction: rtl; } html[lang="ar"] ol, html[lang="ar"] ul { padding-left: 0; padding-right: 1.3em; }
+</style>
+</head>
+<body>
+<main>
+  <h1>なかよし島</h1>
+  <canvas id="hero" class="hero" width="960" height="420" aria-label="なかよし島のイラスト"></canvas>
+  <a class="play" href="game/">🏝 ゲームを遊ぶ</a>
+
+  <h2>どんなゲーム？</h2>
+  <p>どうぶつたちが住む小さな島で、のんびりくらすゲームです。スマホでもパソコンでも遊べます。</p>
+  <ol>
+    <li><b>島を歩く</b>：左下のパッド、画面のタップ、またはキーボード（矢印キー・WASD）で歩きます。</li>
+    <li><b>どうぶつと話す</b>：島には6人のどうぶつ（うさぎ・くま・ねこ・いぬ・ペンギン・ぶた）が住んでいます。毎日話しかけると仲よくなり、プレゼントをくれることもあります。</li>
+    <li><b>魚つり</b>：つりざおを持って砂浜から海に向かってボタンを押します。ウキがしずんで「！」が出たら、すぐ引きます。</li>
+    <li><b>虫とり</b>：あみを持って虫に近づき、ボタンを押します。近づきすぎると、にげられます。</li>
+    <li><b>くだもの</b>：りんご・もも・みかんの木をゆらすと、実が落ちてきます。</li>
+    <li><b>おみせ</b>：ハリネズミのマロンのおみせで、魚・虫・くだものを売ってコインをため、道具・家具・服を買えます。</li>
+    <li><b>おうち</b>：自分のテントに家具を置いてかざれます。コインがたまったら、広いいえにひっこせます。</li>
+    <li><b>図鑑</b>：魚10種類・虫10種類を集めよう。夜にしか出ないものもいます。</li>
+  </ol>
+  <p>島の朝・昼・夜は、遊んでいる端末の時計と同じです。キャラクター・絵・音はすべてこのゲームのオリジナルです。</p>
+
+  <h2>記録の保存と引き継ぎ</h2>
+  <div class="note">
+    <p style="margin:0 0 4px">記録（コイン・もちもの・図鑑・家具・服・どうぶつとの仲よし度）は<b>このブラウザ</b>の中に保存されます。次のときは記録が消えることがあります：</p>
+    <ul style="margin:0 0 6px">
+      <li>iPhoneのSafariで7日くらい遊ばなかったとき</li>
+      <li>ブラウザの履歴やサイトのデータを消したとき</li>
+      <li>プライベートモードで遊んだとき</li>
+    </ul>
+    <p style="margin:0">別のブラウザ・別の端末とは記録が別です。機種変更の前に<a href="/transfer/?from=/nakayoshi-shima/game/">引き継ぎページ（全ゲーム共通）</a>で引き継ぎIDを発行してメモしてください。アップデートで記録が消えることはありません。</p>
+  </div>
+
+  <h2>フォルダ構成（ファイルの置き場所）</h2>
+<pre>nakayoshi-shima/
+├─ index.html          … このページ（説明ページ）
+├─ version.json        … 公開日時（自動更新のチェック用）
+├─ i18n/               … 17言語の翻訳（i18n.js と各言語のファイル）
+├─ tools/
+│   ├─ stamp.py        … 公開日時（バージョン）を書き込む
+│   └─ autoupdate.py   … 自動更新のしくみを書き込む
+└─ game/               … ゲーム本体（https://nikkukyuu-code.github.io/nakayoshi-shima/game/）
+    ├─ index.html      … タイトル・島・図鑑・おみせ・もちもの・おうち・あそびかたの画面
+    ├─ css/style.css   … 見た目（スマホ幅のレイアウト）
+    ├─ js/data.js      … 魚・虫・くだもの・家具・服・道具・どうぶつのデータと公開日時
+    ├─ js/art.js       … 絵（キャンバスで描くオリジナルの絵）
+    ├─ js/save.js      … 記録の保存（減らない仕組み）
+    ├─ js/meta.js      … バージョン表示・アクセス数
+    ├─ js/sound.js     … 効果音
+    ├─ js/game.js      … ゲームの動き（歩く・話す・つり・虫とり・おみせ・おうち）
+    └─ assets/         … 画像フォルダ（絵はすべてプログラムで描くので空）</pre>
+  <table>
+    <tr><th>保存データ（localStorage）</th><th>中身</th></tr>
+    <tr><td><code>nakayoshi-save-v1</code></td><td>コイン（獲得合計・使った合計）、もちもの、図鑑、道具、服、家具の配置、どうぶつとの仲よし度、くだものの木</td></tr>
+    <tr><td><code>nakayoshi-save-v1-bak</code></td><td>上のバックアップ（毎回いっしょに保存）</td></tr>
+    <tr><td><code>nakayoshi-pref-v1</code></td><td>設定（音のON/OFF）</td></tr>
+  </table>
+
+  <footer>
+    <p>バージョン（公開日時）：<span class="build">2026-11-29 20:27:43</span></p>
+    <p><a href="game/">ゲームを遊ぶ</a>・<a href="/">ゲーム一覧（トップページ）</a>・<a href="/transfer/">引き継ぎ</a>・<a href="https://freegame-mugen.jp/cms/mt-cp.cgi?__mode=view&amp;blog_id=1&amp;id=13413" target="_blank" rel="noopener">フリーゲーム夢現</a></p>
+  </footer>
+</main>
+<script src="game/js/data.js?v=20261129202743"></script>
+<script src="game/js/art.js?v=20261129202743"></script>
+<script>
+/* 説明ページの絵（ゲームと同じオリジナルの描画） */
+(function () {
+  var cv = document.getElementById('hero'), c = cv.getContext('2d'), A = NK.Art, w = cv.width, h = cv.height, s = 110;
+  var g = c.createLinearGradient(0, 0, 0, h); g.addColorStop(0, '#9fe0f5'); g.addColorStop(0.45, '#d8f6ff'); g.addColorStop(0.46, '#4fb6d6'); g.addColorStop(1, '#2f8fb0');
+  c.fillStyle = g; c.fillRect(0, 0, w, h);
+  A.circ(c, w * 0.86, h * 0.15, 34, '#fff3a0');
+  A.ell(c, w * 0.25, h * 0.14, 60, 18, 'rgba(255,255,255,.9)'); A.ell(c, w * 0.55, h * 0.22, 80, 20, 'rgba(255,255,255,.9)');
+  A.ell(c, w / 2, h * 0.9, w * 0.48, h * 0.3, '#f7e3a8'); A.ell(c, w / 2, h * 0.92, w * 0.42, h * 0.24, '#8fd16f');
+  A.building(c, w * 0.12, h * 0.6, s * 1.2, s * 0.8, '#fff3dc', '#ff8a5c', false, 'house');
+  A.building(c, w * 0.62, h * 0.62, s * 1.3, s * 0.75, '#fff3dc', '#3fa34d', false, 'shop');
+  A.tree(c, w * 0.88, h * 0.95, s * 0.9, NK.ITEM.momo, 3, 0, false);
+  var V = NK.VILLAGERS, xs = [0.3, 0.4, 0.5, 0.58, 0.47, 0.37];
+  V.forEach(function (v, i) { A.animal(c, v, w * xs[i], h * (i < 4 ? 0.98 : 0.84), s * 0.75, i % 2 ? 'left' : 'right', 0, false); });
+  A.player(c, w * 0.22, h * 1.0, s * 0.75, { shirt: 'shirt_yellow', hat: 'hat_straw' }, 'right', 0, false, 'net', 0);
+})();
+</script>
+</body>
+</html>

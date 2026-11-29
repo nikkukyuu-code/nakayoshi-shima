@@ -1,0 +1,357 @@
+0|Pulau Nakayoshi — Tentang
+1|Pulau Nakayoshi
+2|Ilustrasi Pulau Nakayoshi
+3|🏝 Main
+4|Game seperti apa ini?
+5|Game santai tentang hidup di pulau kecil bersama teman-teman hewan. Bisa dimainkan di ponsel dan komputer.
+6|Jalan-jalan di pulau
+7|: Berjalan dengan pad di kiri bawah, ketuk layar, atau pakai keyboard (panah / WASD).
+8|Mengobrol dengan hewan
+9|: Enam hewan tinggal di pulau (kelinci, beruang, kucing, anjing, penguin, dan babi). Ajak mereka bicara setiap hari agar akrab — kadang mereka memberimu hadiah.
+10|Memancing
+11|: Pegang joran, hadap ke laut dari pantai, lalu tekan tombol. Saat pelampung tenggelam dan muncul "!", segera tarik.
+12|Menangkap serangga
+13|: Pegang jaring, dekati serangga, lalu tekan tombol. Kalau terlalu dekat, serangga akan terbang.
+14|Buah
+15|: Goyangkan pohon apel, persik, dan jeruk agar buahnya jatuh.
+16|Toko
+17|: Di toko Maron si landak, jual ikan, serangga, dan buah untuk mengumpulkan koin, lalu beli alat, perabot, dan pakaian.
+18|Rumah
+19|: Hias tendamu dengan perabot. Kalau koinmu cukup, kamu bisa pindah ke rumah yang lebih besar.
+20|Ensiklopedia
+21|: Kumpulkan 10 jenis ikan dan 10 jenis serangga. Ada yang hanya muncul di malam hari.
+22|Pagi, siang, dan malam di pulau mengikuti jam perangkatmu. Semua karakter, gambar, dan suara adalah asli buatan game ini.
+23|Penyimpanan & transfer data
+24|Datamu (koin, barang, ensiklopedia, perabot, pakaian, dan keakraban dengan hewan) disimpan di
+25|browser ini
+26|. Data bisa hilang jika:
+27|kamu tidak bermain di Safari iPhone selama sekitar 7 hari
+28|kamu menghapus riwayat browser atau data situs
+29|kamu bermain dalam mode pribadi
+30|Browser dan perangkat lain punya data terpisah. Sebelum ganti ponsel, gunakan
+31|halaman transfer (sama untuk semua game)
+32|untuk mendapatkan ID transfer dan catat. Pembaruan tidak pernah menghapus data.
+33|Struktur folder (letak file)
+34|├─ index.html          … halaman ini (tentang)
+35|├─ version.json        … waktu rilis (untuk cek pembaruan otomatis)
+36|├─ i18n/               … terjemahan 17 bahasa (i18n.js dan satu file per bahasa)
+37|│   ├─ stamp.py        … menulis waktu rilis (versi)
+38|│   └─ autoupdate.py   … menulis kode pembaruan otomatis
+39|└─ game/               … game-nya (https://nikkukyuu-code.github.io/nakayoshi-shima/game/)
+40|├─ index.html      … layar judul, pulau, ensiklopedia, toko, barang, rumah, dan cara main
+41|├─ css/style.css   … tampilan (tata letak selebar ponsel)
+42|├─ js/data.js      … data ikan, serangga, buah, perabot, pakaian, alat, dan hewan, serta waktu rilis
+43|├─ js/art.js       … grafis (gambar asli yang digambar di canvas)
+44|├─ js/save.js      … penyimpanan data (sistem yang tidak pernah berkurang)
+45|├─ js/meta.js      … tampilan versi dan penghitung akses
+46|├─ js/sound.js     … efek suara
+47|├─ js/game.js      … logika game (berjalan, mengobrol, memancing, menangkap serangga, toko, rumah)
+48|└─ assets/         … folder gambar (kosong karena semua digambar oleh program)
+49|Data yang disimpan (localStorage)
+50|Isi
+51|Koin (total didapat / dipakai), barang, ensiklopedia, alat, pakaian, tata letak perabot, keakraban dengan hewan, pohon buah
+52|Cadangan data di atas (disimpan bersamaan setiap kali)
+53|Pengaturan (suara nyala/mati)
+54|Versi (waktu rilis):
+55|Main
+56|Daftar game (beranda)
+57|Transfer data
+58|Free Game Mugen
+59|Game browser "Pulau Nakayoshi" — kamu juga bisa memainkan game lain di sini
+60|📤 Bagikan
+61|🔊 Suara NYALA
+62|Pulau Nakayoshi
+63|∅
+64|🏝 Main
+65|📖 Ensiklopedia
+66|0/20 jenis
+67|🛒 Toko
+68|Jual / Beli
+69|❓ Cara main
+70|🔄 Transfer data
+71|Ponsel baru / pindah data
+72|⚠ Datamu bisa hilang:
+73|· jika tidak bermain di Safari iPhone selama sekitar 7 hari
+74|· jika kamu menghapus riwayat browser atau data situs
+75|· jika bermain dalam mode pribadi
+76|* Data hanya disimpan di browser ini (terpisah dari browser/perangkat lain).
+77|Sebelum ganti ponsel, dapatkan ID di "Transfer data" dan catat (sama untuk semua game — pulihkan hanya dengan ID dan satu angka).
+78|Ke halaman transfer ›
+79|Versi —
+80|Akses —
+81|Tentang game ini (halaman info)
+82|Daftar game
+83|Menu
+84|Gerak
+85|Tangan kosong
+86|Ganti
+87|Periksa
+88|Berhenti
+89|◀ Kembali
+90|🐟 Ikan
+91|🦋 Serangga
+92|Ke menu
+93|Selamat datang! Ini toko Maron.
+94|koin
+95|💰 Jual
+96|🛍 Beli
+97|Barang
+98|Tenda
+99|Ketuk kotak untuk menaruh perabot. Ketuk perabot yang sudah ditaruh untuk menyimpannya.
+100|Beli "Pindah ke rumah" di toko untuk mendapatkan kamar yang lebih luas.
+101|Cara main
+102|: Geser jari di pad kiri bawah, ketuk tempat tujuan, atau pakai panah / WASD.
+103|: Tombol besar di kanan bawah (Spasi / Enter) untuk mengobrol atau memeriksa yang ada di dekatmu. Tulisannya berubah sesuai yang bisa dilakukan.
+104|: Tombol "Ganti" (tombol Q) beralih antara tangan kosong, joran, dan jaring.
+105|Memancing
+106|: Pegang joran, hadap ke laut dari pantai, lalu tekan tombol. Kalau pelampung hanya bergoyang, tunggu. Saat tenggelam dan muncul "!", segera tekan.
+107|: Pegang jaring, dekati serangga, lalu tekan tombol. Kalau terus berjalan dan terlalu dekat, serangga akan terbang.
+108|: Tekan tombol di depan pohon berbuah untuk menggoyangnya. Injak buah yang jatuh untuk mengambilnya. Buah tumbuh lagi dalam sekitar 4 jam.
+109|Hewan
+110|: Enam hewan tinggal di pulau. Ajak mereka bicara setiap hari agar akrab — kadang mereka memberimu hadiah.
+111|: Jual ikan, serangga, dan buah untuk mengumpulkan koin, lalu beli alat, perabot, dan pakaian.
+112|: Masuk ke tendamu untuk menata perabot yang dibeli sesukamu. Kalau tabunganmu cukup, kamu bisa pindah ke rumah yang lebih besar.
+113|Pagi dan malam
+114|: Waktu di pulau sama dengan jammu. Ada ikan dan serangga yang hanya muncul di malam hari.
+115|: Ikan dan serangga yang ditangkap akan tercatat. Total 20 jenis.
+116|Data tersimpan otomatis. Buka barang, ensiklopedia, dan rumah dari menu (☰ / tombol Esc).
+117|🎒 Barang
+118|🏠 Rumah
+119|🏁 Ke judul
+120|▶ Lanjut
+121|Selamat datang di Pulau Nakayoshi!
+122|Halo! Aku Maron dari toko. Ini hadiah kecil untuk merayakan hidupmu di pulau.
+123|Kamu menerima joran, jaring, dan 300 koin!
+124|Ngobrol dengan hewan, tangkap ikan dan serangga, dan nikmati hidup santai.
+125|Mulai
+126|Perabot mana yang mau ditaruh?
+127|Sarden
+128|Ikan kecil yang berenang berkelompok. Sisik peraknya berkilau.
+129|Ikan kembung
+130|Di sisi tubuhnya ada deretan sisik keras dan tajam.
+131|Ikan sebelah
+132|Ikan pipih yang diam di dasar laut. Kedua matanya ada di satu sisi.
+133|Kakap
+134|"Ikan naik pangkat" yang namanya berubah saat tumbuh besar.
+135|Ikan buntal
+136|Saat marah, perutnya mengembang jadi bulat.
+137|Gurita
+138|Menempel di batu dengan delapan lengan dan kabur sambil menyemprot tinta.
+139|Ikan kakap merah
+140|Ikan merah pembawa keberuntungan yang dimakan saat perayaan.
+141|Cakalang
+142|Berenang sangat cepat. Bahan kaldu yang lezat.
+143|Tuna
+144|Pelari cepat lautan — hanya bisa bernapas sambil terus berenang.
+145|Ikan raja haring
+146|Tubuh perak panjang dengan sirip merah. Ikan laut dalam yang sangat langka.
+147|Kupu-kupu kubis
+148|Kupu-kupu bersayap putih. Suka ladang kubis.
+149|Kupu-kupu ekor walet
+150|Kupu-kupu besar dengan corak hitam dan kuning yang cantik.
+151|Lebah madu
+152|Pekerja keras yang mengumpulkan nektar dan membawanya ke sarang.
+153|Kepik
+154|Merah dengan bintik hitam. Katanya membawa keberuntungan.
+155|Capung
+156|Hanya terbang ke depan, jadi disebut juga "serangga kemenangan".
+157|Tonggeret
+158|Berbunyi keras di pohon saat musim panas: miin, miin.
+159|Jangkrik lonceng
+160|Serangga musim gugur dengan suara indah: riin, riin.
+161|Kunang-kunang
+162|Serangga dengan ekor bercahaya. Tinggal dekat air jernih.
+163|Kumbang badak
+164|Raja serangga yang bangga dengan tanduk besarnya.
+165|Kumbang tanduk rusa
+166|Mencengkeram pohon dengan rahang besarnya. Sangat populer.
+167|Apel
+168|Asam manis dan renyah.
+169|Persik
+170|Lembut dan sangat manis.
+171|Jeruk
+172|Wangi saat dikupas.
+173|Kursi kayu
+174|Kursi kayu yang sederhana.
+175|Meja bundar
+176|Meja bundar untuk berkumpul bersama.
+177|Karpet bundar
+178|Karpet yang lembut. Hangat untuk duduk.
+179|Tanaman hias
+180|Sedikit hijau membuat kamar lebih segar.
+181|Lampu
+182|Menerangi kamar dengan cahaya hangat.
+183|Lemari laci
+184|Muat banyak pakaian.
+185|Rak buku
+186|Susun buku-buku favoritmu.
+187|Tempat tidur
+188|Tempat tidur empuk untuk tidur nyenyak.
+189|Jam bandul
+190|Tik-tak, mengukur waktu.
+191|TV
+192|Mungkin menayangkan berita pulau… mungkin.
+193|Akuarium
+194|Akuarium dengan ikan kecil yang berenang.
+195|Piano
+196|Ting! Suaranya indah.
+197|Kemeja kuning
+198|Kemeja favoritmu sejak tiba di pulau.
+199|Kemeja merah
+200|Kemeja merah yang ceria.
+201|Kemeja biru
+202|Kemeja biru warna laut.
+203|Kaus garis-garis
+204|Garis putih dan biru tua. Seperti pelaut.
+205|Hoodie hijau
+206|Ada tudungnya — pas untuk jalan-jalan sore.
+207|Topi jerami
+208|Cocok untuk hari yang cerah.
+209|Topi rajut
+210|Topi rajut yang hangat.
+211|Joran
+212|Gunakan menghadap laut untuk memancing.
+213|Jaring
+214|Gunakan dekat serangga untuk menangkapnya.
+215|Joran kuat
+216|Waktu menarik setelah "!" lebih lama, dan ikan besar lebih sering menggigit.
+217|Jaring besar
+218|Menjangkau serangga lebih jauh dan lebih jarang lolos.
+219|Pindah ke rumah
+220|Pindah dari tenda ke rumah yang luas. Bisa menaruh hingga 20 perabot.
+221|Rumah
+222|Miruru
+223|Kelinci
+224|Ceria
+225|Hari ini juga penuh semangat! Ayo lari bersama!
+226|Habis keliling pulau, jadi lapar.
+227|Hei, hei, mau lomba menangkap serangga? Aku tidak akan kalah!
+228|Udara pagi itu segar sekali, ya!
+229|Kalau melompat, rasanya bisa menyentuh awan!
+230|Sejak kamu datang, pulau jadi makin seru!
+231|Gonbee
+232|Beruang
+233|Santai
+234|Haaah… kalau cuaca cerah, jadi mengantuk.
+235|Kenapa madu enak sekali, ya…
+236|Tidak usah buru-buru. Di pulau waktu berjalan pelan.
+237|Tadi aku tidur siang di bawah pohon.
+238|Memancing? Aku jago menunggu.
+239|Bersamamu aku merasa tenang.
+240|Chocola
+241|Kucing
+242|Modis
+243|Bajumu lumayan juga.
+244|Bagaimana gayaku hari ini?
+245|Kabari aku kalau ada baju baru di toko.
+246|Dekorasi kamar menunjukkan selera.
+247|Minum teh di tepi laut adalah kesenanganku.
+248|Kapan-kapan tunjukkan rumahmu, ya?
+249|Hayate
+250|Anjing
+251|Sporty
+252|Oke, hari ini juga keliling pulau 10 kali!
+253|Habis olahraga, makanan jadi enak!
+254|Untuk memancing ikan besar, butuh lengan yang kuat juga!
+255|Kalau lomba lari, aku tidak akan kalah!
+256|Coba juga peregangan pagi!
+257|Wajahmu bersemangat! Pertahankan!
+258|Penta
+259|Penguin
+260|Pintar
+261|Tahukah kamu? Capung hanya terbang ke depan.
+262|Di malam hari, muncul serangga dan ikan yang berbeda.
+263|Mengisi ensiklopedia itu seru, seperti meneliti.
+264|Aku berasal dari tempat dingin. Pulau ini hangat.
+265|Katanya kunang-kunang bercahaya dekat air jernih.
+266|Tuna hanya bisa bernapas sambil terus berenang.
+267|Momoko
+268|Babi
+269|Baik hati
+270|Senang kamu datang lagi hari ini.
+271|Tidak lapar? Goyangkan pohon, buahnya akan jatuh.
+272|Menyiram bunga adalah kebahagiaanku setiap hari.
+273|Kalau lelah, jangan memaksakan diri.
+274|Kalau semua akur, rasanya pulau juga ikut tersenyum.
+275|Kalau ada masalah, bilang saja kapan pun.
+276|Maron
+277|Landak
+278|Selamat pagi!
+279|Halo!
+280|Sudah sore, ya.
+281|Selamat malam. Pulau di malam hari juga indah.
+282|{0}/{1} jenis
+283|{0} kabur!
+284|Lanjut
+285|Tarik!
+286|Tarik
+287|Masuk
+288|Ngobrol
+289|Tangkap
+290|Pancing
+291|Goyang
+292|Ini rumah {0}.
+293|Hadap ke laut lalu pakai joran
+294|Tidak ada apa-apa di dekat sini
+295|Ini, ambil ya!
+296|Kamu menerima {0}!
+297|Pohon digoyang. Tidak ada yang jatuh.
+298|Belum ada buah. Datang lagi nanti.
+299|{0} jatuh!
+300|Kabur…
+301|Terlambat… kabur.
+302|Kamu menarik kail
+303|Terlalu cepat! Kabur…
+304|Dapat ikan {0}!
+305|Dapat serangga {0}!
+306|Laku {0} koin
+307|Mengambil {0}!
+308|{0} koin
+309|Tidak ada yang bisa dijual. Ayo tangkap ikan dan serangga!
+310|Jual semua ikan, serangga, dan buah
+311|Totalnya {0} koin!
+312|Jual 1
+313|Aku beli {0} seharga {1} koin!
+314|Jual semua
+315|Alat
+316|Dimiliki
+317|Beli
+318|Membeli {0}!
+319|Perabot
+320|Dimiliki: {0}
+321|Pakaian
+322|Sudah pindah
+323|Pindahan selesai! Nikmati rumahmu yang lebih luas.
+324|Ikan, serangga & buah
+325|Belum punya apa-apa
+326|Di rumah: {0}
+327|Di rumah
+328|Belum punya perabot. Bisa dibeli di toko.
+329|Dipakai
+330|Pakai
+331|Lepas
+332|Pegang
+333|Kamu memakai alat yang lebih baik di atas
+334|Perabot ditaruh {0}/{1}
+335|Taruh perabot
+336|Tidak ada perabot untuk ditaruh. Beli di toko atau dapatkan dari hewan.
+337|Ditemukan {0}/{1} jenis
+338|Kapan saja
+339|Pagi–sore (5:00–18:00)
+340|Malam (18:00–5:00)
+341|Muncul: {0}
+342|Tempat: {0}
+343|Terbang
+344|Di bunga
+345|Di batang pohon
+346|Di rerumputan
+347|Laut
+348|Harga: {0} koin
+349|Ditangkap: {0}
+350|Belum ditemukan.
+351|🔇 Suara MATI
+352|Bagikan di X
+353|Bagikan di LINE
+354|Tautan disalin
+355|Versi {0}
+356|Akses {0}

@@ -1,0 +1,357 @@
+0|Nakayoshi Adası — Hakkında
+1|Nakayoshi Adası
+2|Nakayoshi Adası çizimi
+3|🏝 Oyna
+4|Nasıl bir oyun?
+5|Hayvan dostlarla küçük bir adada sakin bir yaşam sürdüğün bir oyun. Telefonda ve bilgisayarda oynanabilir.
+6|Adada gez
+7|: Sol alttaki ped, ekrana dokunma veya klavye (ok tuşları / WASD) ile yürü.
+8|Hayvanlarla konuş
+9|: Adada altı hayvan yaşıyor (tavşan, ayı, kedi, köpek, penguen ve domuz). Her gün onlarla konuşup arkadaş ol — bazen sana hediye verirler.
+10|Balık tutma
+11|: Oltayı al, kumsaldan denize dön ve düğmeye bas. Şamandıra batıp "!" çıkınca hemen çek.
+12|Böcek yakalama
+13|: Ağı al, böceğe yaklaş ve düğmeye bas. Fazla yaklaşırsan uçup gider.
+14|Meyveler
+15|: Elma, şeftali ve mandalina ağaçlarını sallayınca meyve düşer.
+16|Dükkân
+17|: Kirpi Maron'un dükkânında balık, böcek ve meyve satıp jeton biriktir; alet, mobilya ve kıyafet al.
+18|Ev
+19|: Çadırını mobilyalarla süsle. Yeterli jetonun olunca daha büyük bir eve taşınabilirsin.
+20|Ansiklopedi
+21|: 10 tür balık ve 10 tür böcek topla. Bazıları yalnızca geceleri çıkar.
+22|Adadaki sabah, gündüz ve gece cihazının saatine göre değişir. Tüm karakterler, çizimler ve sesler bu oyuna özgüdür.
+23|Kayıt ve veri aktarımı
+24|Verilerin (jetonlar, eşyalar, ansiklopedi, mobilya, kıyafetler ve hayvanlarla dostluk)
+25|bu tarayıcıda
+26|kaydedilir. Şu durumlarda kaybolabilir:
+27|iPhone'da Safari ile yaklaşık 7 gün oynamazsan
+28|tarayıcı geçmişini veya site verilerini silersen
+29|gizli modda oynarsan
+30|Diğer tarayıcı ve cihazların verileri ayrıdır. Telefon değiştirmeden önce
+31|aktarım sayfasından (tüm oyunlarda ortak)
+32|bir aktarım ID'si al ve not et. Güncellemeler verilerini asla silmez.
+33|Klasör yapısı (dosyalar nerede)
+34|├─ index.html          … bu sayfa (hakkında)
+35|├─ version.json        … yayın zamanı (otomatik güncelleme kontrolü için)
+36|├─ i18n/               … 17 dilde çeviri (i18n.js ve her dil için bir dosya)
+37|│   ├─ stamp.py        … yayın zamanını (sürüm) yazar
+38|│   └─ autoupdate.py   … otomatik güncelleme kodunu yazar
+39|└─ game/               … oyunun kendisi (https://nikkukyuu-code.github.io/nakayoshi-shima/game/)
+40|├─ index.html      … başlık, ada, ansiklopedi, dükkân, eşyalar, ev ve nasıl oynanır ekranları
+41|├─ css/style.css   … görünüm (telefon genişliğinde düzen)
+42|├─ js/data.js      … balık, böcek, meyve, mobilya, kıyafet, alet ve hayvan verileri ile yayın zamanı
+43|├─ js/art.js       … grafikler (canvas'a çizilen özgün resimler)
+44|├─ js/save.js      … veri kaydı (hiçbir şeyin azalmadığı bir sistem)
+45|├─ js/meta.js      … sürüm gösterimi ve erişim sayacı
+46|├─ js/sound.js     … ses efektleri
+47|├─ js/game.js      … oyun mantığı (yürüme, konuşma, balık, böcek, dükkân, ev)
+48|└─ assets/         … resim klasörü (her şey programla çizildiği için boş)
+49|Kaydedilen veriler (localStorage)
+50|İçerik
+51|Jetonlar (toplam kazanılan / harcanan), eşyalar, ansiklopedi, aletler, kıyafetler, mobilya düzeni, hayvanlarla dostluk, meyve ağaçları
+52|Yukarıdakinin yedeği (her seferinde birlikte kaydedilir)
+53|Ayarlar (ses açık/kapalı)
+54|Sürüm (yayın zamanı):
+55|Oyna
+56|Oyun listesi (ana sayfa)
+57|Veri aktarımı
+58|Free Game Mugen
+59|Tarayıcı oyunu "Nakayoshi Adası" — burada başka oyunlar da oynayabilirsin
+60|📤 Paylaş
+61|🔊 Ses AÇIK
+62|Nakayoshi Adası
+63|∅
+64|🏝 Oyna
+65|📖 Ansiklopedi
+66|0/20 tür
+67|🛒 Dükkân
+68|Sat / Al
+69|❓ Nasıl oynanır
+70|🔄 Veri aktarımı
+71|Yeni telefon / veri taşıma
+72|⚠ Verilerin kaybolabilir:
+73|· iPhone'da Safari ile yaklaşık 7 gün oynamazsan
+74|· tarayıcı geçmişini veya site verilerini silersen
+75|· gizli modda oynarsan
+76|* Veriler yalnızca bu tarayıcıda kaydedilir (diğer tarayıcı/cihazlardan ayrı).
+77|Telefon değiştirmeden önce "Veri aktarımı"ndan bir ID al ve not et (tüm oyunlarda ortak — sadece ID ve bir sayı ile geri yüklenir).
+78|Aktarım sayfasına git ›
+79|Sürüm —
+80|Erişim —
+81|Bu oyun hakkında (bilgi sayfası)
+82|Oyun listesi
+83|Menü
+84|Hareket
+85|Boş el
+86|Değiştir
+87|İncele
+88|Bırak
+89|◀ Geri
+90|🐟 Balıklar
+91|🦋 Böcekler
+92|Menüye
+93|Hoş geldin! Burası Maron'un dükkânı.
+94|jeton
+95|💰 Sat
+96|🛍 Al
+97|Eşyalar
+98|Çadır
+99|Mobilya koymak için bir kareye dokun. Koyduğun mobilyaya dokunursan kaldırılır.
+100|Daha geniş bir oda için dükkândan "Eve taşın"ı satın al.
+101|Nasıl oynanır
+102|: Sol alttaki pedde parmağını kaydır, gitmek istediğin yere dokun ya da ok tuşları / WASD kullan.
+103|: Sağ alttaki büyük düğme (Boşluk / Enter) yakındakiyle konuşur veya inceler. Üzerindeki yazı ne yapabileceğine göre değişir.
+104|: "Değiştir" düğmesi (Q tuşu) boş el, olta ve ağ arasında geçiş yapar.
+105|Balık tutma
+106|: Oltayı al, kumsaldan denize dön ve düğmeye bas. Şamandıra sadece kıpırdıyorsa bekle. Batıp "!" çıkınca hemen bas.
+107|: Ağı al, böceğe yaklaş ve düğmeye bas. Yürümeye devam edip fazla yaklaşırsan uçup gider.
+108|: Meyveli bir ağacın önünde düğmeye basıp salla. Düşen meyvelerin üzerine basarak topla. Yaklaşık 4 saatte yeniden yetişir.
+109|Hayvanlar
+110|: Adada altı hayvan yaşıyor. Her gün onlarla konuşup arkadaş ol — bazen sana hediye verirler.
+111|: Balık, böcek ve meyve satıp jeton biriktir; alet, mobilya ve kıyafet al.
+112|: Çadırına girip aldığın mobilyaları istediğin gibi yerleştir. Yeterince biriktirince daha büyük bir eve taşınabilirsin.
+113|Sabah ve gece
+114|: Adanın saati senin saatinle aynıdır. Bazı balık ve böcekler yalnızca geceleri çıkar.
+115|: Yakaladığın balık ve böcekler kaydedilir. Toplam 20 tür.
+116|Veriler otomatik kaydedilir. Eşyalar, ansiklopedi ve evi menüden (☰ / Esc tuşu) aç.
+117|🎒 Eşyalar
+118|🏠 Ev
+119|🏁 Başlığa
+120|▶ Devam
+121|Nakayoshi Adası'na hoş geldin!
+122|Merhaba! Ben dükkândan Maron. Ada hayatının başlangıcı için küçük bir hediye.
+123|Bir olta, bir ağ ve 300 jeton aldın!
+124|Hayvanlarla konuş, balık ve böcek yakala, keyfine bak.
+125|Başla
+126|Hangi mobilyayı koymak istersin?
+127|Sardalya
+128|Sürüler hâlinde yüzen küçük bir balık. Gümüş pulları parıldar.
+129|İstavrit
+130|Yan tarafında sert, dikenli pullardan bir sıra vardır.
+131|Pisi balığı
+132|Deniz dibinde hareketsiz duran yassı bir balık. İki gözü de aynı taraftadır.
+133|Levrek
+134|Büyüdükçe adı değişen bir "terfi balığı".
+135|Balon balığı
+136|Kızınca karnını şişirip yusyuvarlak olur.
+137|Ahtapot
+138|Sekiz koluyla kayalara tutunur ve mürekkep püskürterek kaçar.
+139|Mercan balığı
+140|Kutlamalarda yenen, şans getiren kırmızı bir balık.
+141|Palamut
+142|Çok hızlı yüzer. Lezzetli bir et suyunun temelidir.
+143|Ton balığı
+144|Denizin sprinteri — sadece yüzmeye devam ederek nefes alabilir.
+145|Kürek balığı
+146|Kırmızı yüzgeçli uzun gümüş gövde. Çok nadir görülen bir derin deniz balığı.
+147|Lahana kelebeği
+148|Beyaz kanatlı bir kelebek. Lahana tarlalarını sever.
+149|Kırlangıçkuyruk
+150|Güzel siyah-sarı desenli büyük bir kelebek.
+151|Bal arısı
+152|Nektar toplayıp kovana taşıyan çalışkan bir böcek.
+153|Uğur böceği
+154|Siyah benekli kırmızı. Şans getirdiği söylenir.
+155|Yusufçuk
+156|Sadece ileri uçar, bu yüzden "zafer böceği" de denir.
+157|Ağustos böceği
+158|Yaz ağaçlarında yüksek sesle öter: miin, miin.
+159|Çan cırcırı
+160|Güzel sesli bir sonbahar böceği: riin, riin.
+161|Ateş böceği
+162|Kuyruğu parlayan bir böcek. Temiz suların yakınında yaşar.
+163|Gergedan böceği
+164|Büyük boynuzuyla gurur duyan böceklerin kralı.
+165|Geyik böceği
+166|Büyük çeneleriyle ağaçlara tutunur. Çok sevilir.
+167|Elma
+168|Mayhoş ve kıtır kıtır.
+169|Şeftali
+170|Yumuşak ve çok tatlı.
+171|Mandalina
+172|Soyunca güzel kokar.
+173|Ahşap sandalye
+174|Sade bir ahşap sandalye.
+175|Yuvarlak masa
+176|Herkesin etrafında toplanabileceği yuvarlak masa.
+177|Yuvarlak halı
+178|Yumuşacık bir halı. Üzerinde oturmak sıcacık.
+179|Saksı bitkisi
+180|Biraz yeşillik odayı canlandırır.
+181|Lamba
+182|Odayı sıcak bir ışıkla aydınlatır.
+183|Çekmeceli dolap
+184|Bir sürü kıyafet sığar.
+185|Kitaplık
+186|Sevdiğin kitapları diz.
+187|Yatak
+188|Derin uyku için yumuşak bir yatak.
+189|Sarkaçlı saat
+190|Tik tak, zamanı ölçer.
+191|Televizyon
+192|Belki ada haberleri çıkar… belki.
+193|Akvaryum
+194|İçinde küçük balıkların yüzdüğü bir akvaryum.
+195|Piyano
+196|Tın! Güzel bir sesi var.
+197|Sarı gömlek
+198|Adaya geldiğinden beri giydiğin en sevdiğin gömlek.
+199|Kırmızı gömlek
+200|Neşeli kırmızı bir gömlek.
+201|Mavi gömlek
+202|Deniz rengi mavi bir gömlek.
+203|Çizgili tişört
+204|Beyaz ve lacivert çizgiler. Tıpkı bir denizci gibi.
+205|Yeşil kapüşonlu
+206|Kapüşonlu — akşam yürüyüşleri için ideal.
+207|Hasır şapka
+208|Güneşli günler için harika.
+209|Örgü bere
+210|Sıcacık bir örgü bere.
+211|Olta
+212|Balık tutmak için denize dönük kullan.
+213|Ağ
+214|Böcek yakalamak için yakınında kullan.
+215|Sağlam olta
+216|"!" sonrası çekme süresi uzar, büyük balıklar daha sık vurur.
+217|Büyük ağ
+218|Daha uzaktaki böceklere ulaşır ve daha az kaçırır.
+219|Eve taşın
+220|Çadırdan geniş bir eve taşın. 20 mobilyaya kadar koyabilirsin.
+221|Ev
+222|Miruru
+223|Tavşan
+224|Enerjik
+225|Bugün de enerji doluyum! Haydi birlikte koşalım!
+226|Adayı dolaştım, şimdi acıktım.
+227|Hey, hey, böcek yakalama yarışı yapalım mı? Kaybetmem!
+228|Sabah havası çok güzel, değil mi!
+229|Zıplayınca bulutlara dokunabilecekmişim gibi geliyor!
+230|Sen geldiğinden beri ada daha da eğlenceli!
+231|Gonbee
+232|Ayı
+233|Rahat
+234|Haaah… hava güzel olunca uykum geliyor.
+235|Bal neden bu kadar lezzetli acaba…
+236|Acele yok. Adada zaman yavaş akar.
+237|Ağacın altında kestiriyordum.
+238|Balık tutmak mı? Beklemekte iyiyimdir.
+239|Seninleyken içim rahat.
+240|Chocola
+241|Kedi
+242|Şık
+243|Kıyafetin hiç fena değil.
+244|Bugünkü kombinim nasıl?
+245|Dükkâna yeni kıyafet gelince haber ver.
+246|Oda düzeni zevki gösterir.
+247|Deniz kenarında çay içmek benim keyfim.
+248|Bir gün evini bana da gösterir misin?
+249|Hayate
+250|Köpek
+251|Sportif
+252|Hadi, bugün de adanın etrafında 10 tur!
+253|Spordan sonra yemek çok lezzetli!
+254|Büyük balık tutmak için güçlü kollar da lazım!
+255|Koşu yarışında kimseye yenilmem!
+256|Sen de sabah esnemesini dene!
+257|Yüzün çok canlı! Böyle devam!
+258|Penta
+259|Penguen
+260|Bilgiç
+261|Biliyor musun? Yusufçuklar sadece ileri uçar.
+262|Geceleri farklı böcekler ve balıklar çıkar.
+263|Ansiklopediyi doldurmak araştırma yapmak gibi eğlenceli.
+264|Soğuk bir yerden geldim. Bu ada sıcacık.
+265|Ateş böceklerinin temiz suların yakınında parladığı söylenir.
+266|Ton balıkları sadece yüzmeye devam ederek nefes alabilir.
+267|Momoko
+268|Domuz
+269|Nazik
+270|Bugün de geldiğine sevindim.
+271|Acıkmadın mı? Ağacı sallarsan meyve düşer.
+272|Çiçekleri sulamak her günkü mutluluğum.
+273|Yorulduysan kendini zorlama.
+274|Herkes iyi geçinince ada da gülümsüyor gibi.
+275|Bir derdin olursa istediğin zaman söyle.
+276|Maron
+277|Kirpi
+278|Günaydın!
+279|Merhaba!
+280|Akşam oldu bile.
+281|İyi akşamlar. Ada geceleri de güzel.
+282|{0}/{1} tür
+283|{0} kaçtı!
+284|İleri
+285|Çek!
+286|Çek
+287|Gir
+288|Konuş
+289|Yakala
+290|Balık tut
+291|Salla
+292|Burada {0} yaşıyor.
+293|Denize dönüp oltayı kullan
+294|Yakında bir şey yok
+295|Al, bu senin!
+296|{0} aldın!
+297|Ağacı salladın. Hiçbir şey düşmedi.
+298|Şimdilik meyve yok. Sonra tekrar gel.
+299|{0} düştü!
+300|Kaçtı…
+301|Geç kaldın… kaçtı.
+302|Oltayı geri çektin
+303|Çok erken! Kaçtı…
+304|{0} tuttun!
+305|{0} yakaladın!
+306|{0} jetona satılır
+307|{0} topladın!
+308|{0} jeton
+309|Satacak bir şey yok. Balık ve böcek yakala!
+310|Tüm balık, böcek ve meyveleri sat
+311|Toplam {0} jeton!
+312|1 sat
+313|{0} için {1} jeton veririm!
+314|Hepsini sat
+315|Aletler
+316|Sende var
+317|Al
+318|{0} aldın!
+319|Mobilya
+320|Sende: {0}
+321|Kıyafetler
+322|Taşınıldı
+323|Taşınma tamam! Genişleyen evinin tadını çıkar.
+324|Balık, böcek ve meyve
+325|Henüz hiçbir şey yok
+326|Evde: {0}
+327|Evde
+328|Henüz mobilyan yok. Dükkândan alabilirsin.
+329|Giyili
+330|Giy
+331|Çıkar
+332|Tut
+333|Yukarıdaki daha iyi aleti kullanıyorsun
+334|Konan mobilya {0}/{1}
+335|Mobilya koy
+336|Koyacak mobilya yok. Dükkândan al veya hayvanlardan hediye al.
+337|Bulunan {0}/{1} tür
+338|Her zaman
+339|Sabah–akşam (5:00–18:00)
+340|Gece (18:00–5:00)
+341|Görülür: {0}
+342|Yer: {0}
+343|Uçarken
+344|Çiçeklerde
+345|Ağaç gövdesinde
+346|Çimenlerde
+347|Deniz
+348|Fiyat: {0} jeton
+349|Yakalanan: {0}
+350|Henüz bulunmadı.
+351|🔇 Ses KAPALI
+352|X'te paylaş
+353|LINE'da paylaş
+354|Bağlantı kopyalandı
+355|Sürüm {0}
+356|Erişim {0}
