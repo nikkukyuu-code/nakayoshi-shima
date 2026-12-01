@@ -355,3 +355,4 @@
 354|Lien copié
 355|Version {0}
 356|Visites {0}
+357|Action Game no Iori

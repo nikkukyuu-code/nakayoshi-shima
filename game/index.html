@@ -30,7 +30,7 @@
 <!--nk-autoupdate--><script>
 /* 自動更新: 新しい版が公開されたら、安全なとき（タイトル画面など・試合中でない）だけ自動で読み込み直す。記録(localStorage)には触れない。 */
 (function () {
-  var PAGE_LABEL = '2026-11-29 20:27:43';
+  var PAGE_LABEL = '2026-12-02 00:12:38';
   var URL = '/nakayoshi-shima/version.json', KEY = 'nkReloadFor:nakayoshi-shima', EVERY = 60;
   function safe() { try { return !!(document.getElementById('scr-title').classList.contains('active') && !document.querySelector('.overlay.show')); } catch (e) { return false; } }
   var busy = false;
@@ -52,14 +52,14 @@
   window.addEventListener('pageshow', function (e) { if (e.persisted) check(); });
 })();
 </script><!--/nk-autoupdate-->
-<script>window.NK_I18N_CFG={"base": "../", "anchors": [["h1.logo", "prepend"], ["#hud-title", "prepend"], ["#scr-dex .sub-head h2", "prepend"], ["#scr-shop .sub-head h2", "prepend"], ["#scr-inv .sub-head h2", "prepend"], ["#scr-house .sub-head h2", "prepend"], ["#scr-howto .sub-head h2", "prepend"]]};</script><script src="../i18n/i18n.js?v=20261129202743"></script>
+<script>window.NK_I18N_CFG={"base": "../", "anchors": [["h1.logo", "prepend"], ["#hud-title", "prepend"], ["#scr-dex .sub-head h2", "prepend"], ["#scr-shop .sub-head h2", "prepend"], ["#scr-inv .sub-head h2", "prepend"], ["#scr-house .sub-head h2", "prepend"], ["#scr-howto .sub-head h2", "prepend"]]};</script><script src="../i18n/i18n.js?v=20261202001238"></script>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no" />
-<meta name="nk-v" content="20261129202743" />
+<meta name="nk-v" content="20261202001238" />
 <title>なかよし島</title>
 <meta name="description" content="どうぶつたちとくらす島のブラウザゲーム。魚つり・虫とり・くだもの集め、おみせで家具や服を買って、自分のおうちをかざろう。" />
 <meta name="theme-color" content="#2f8fb0" />
 <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
-<link rel="stylesheet" href="css/style.css?v=20261129202743" />
+<link rel="stylesheet" href="css/style.css?v=20261202001238" />
 <script>if (document.documentElement.lang === 'ar') document.documentElement.classList.add('is-rtl');</script>
 <script>
 /* 訪問ログ (nikkukyuu-visitlog): 1タブ1回 + 人らしい訪問の印・共有ボタン（対戦はないので対戦の記録はなし）。IPや個人情報は送らない。失敗しても何もしない。 */
@@ -126,7 +126,7 @@
       <span class="sn-p">スマホを買い替える前に「引き継ぎ」で引き継ぎIDを発行してメモしてください（全ゲーム共通・IDと数字だけで戻せます）。<u>引き継ぎページへ ›</u></span>
     </a>
     <p class="meta"><span id="meta-version">バージョン —</span><span class="sep">｜</span><span id="meta-visits">アクセス —</span><span class="sep" hidden>｜</span><span id="meta-battles" hidden>bc —</span></p>
-    <p class="foot"><a href="../">このゲームについて（説明ページ）</a>・<a href="/">ゲーム一覧</a>・<a href="https://freegame-mugen.jp/cms/mt-cp.cgi?__mode=view&amp;blog_id=1&amp;id=13413" target="_blank" rel="noopener">フリーゲーム夢現</a></p>
+    <p class="foot"><a href="../">このゲームについて（説明ページ）</a>・<a href="/">ゲーム一覧</a>・<a href="https://freegame-mugen.jp/cms/mt-cp.cgi?__mode=view&amp;blog_id=1&amp;id=13413" target="_blank" rel="noopener">フリーゲーム夢現</a>・<a href="https://game-ac.com/" target="_blank" rel="noopener" style="white-space:nowrap">アクションゲームの庵</a></p>
   </section>
 
   <!-- ===== ISLAND ===== -->
@@ -251,12 +251,12 @@
     <button type="button" id="pick-close" class="btn sub">やめる</button>
   </div></div>
 </div>
-<script src="js/data.js?v=20261129202743"></script>
-<script src="js/art.js?v=20261129202743"></script>
-<script src="js/save.js?v=20261129202743"></script>
-<script src="js/meta.js?v=20261129202743"></script>
-<script src="js/sound.js?v=20261129202743"></script>
-<script src="js/game.js?v=20261129202743"></script>
+<script src="js/data.js?v=20261202001238"></script>
+<script src="js/art.js?v=20261202001238"></script>
+<script src="js/save.js?v=20261202001238"></script>
+<script src="js/meta.js?v=20261202001238"></script>
+<script src="js/sound.js?v=20261202001238"></script>
+<script src="js/game.js?v=20261202001238"></script>
 <script>
 /* 共有ボタン: navigator.share → fallback copy + toast (X / LINE) */
 (function () {

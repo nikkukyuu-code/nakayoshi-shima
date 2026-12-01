@@ -355,3 +355,4 @@
 354|Tautan disalin
 355|Versi {0}
 356|Akses {0}
+357|Action Game no Iori

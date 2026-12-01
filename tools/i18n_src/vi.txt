@@ -355,3 +355,4 @@
 354|Đã sao chép liên kết
 355|Phiên bản {0}
 356|Lượt truy cập {0}
+357|Action Game no Iori

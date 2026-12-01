@@ -355,3 +355,4 @@
 354|Bağlantı kopyalandı
 355|Sürüm {0}
 356|Erişim {0}
+357|Action Game no Iori

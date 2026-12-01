@@ -163,3 +163,6 @@ html:not([lang="ja"]) .act-btn { font-size: .85rem; }
 @media (max-width: 380px) { .hud-title { font-size: .84rem; } .hud-pill { font-size: .74rem; padding: 3px 6px; } .menu-btn { padding: 3px 8px; } }
 @media (max-width: 340px) { .btn-row .btn, .menu-grid .btn { font-size: .8rem; padding-left: 5px; padding-right: 5px; } .menu-grid { gap: 8px; } .menu-card { padding: 14px 12px; } }
 html[lang="ko"] body { word-break: keep-all; overflow-wrap: break-word; }
+
+/* footer links (incl. アクションゲームの庵): tighter lines so the title screen keeps fitting */
+#scr-title .foot { line-height: 1.25; }
