@@ -355,4 +355,6 @@
 354|คัดลอกลิงก์แล้ว
 355|เวอร์ชัน {0}
 356|ผู้เข้าชม {0}
-357|Action Game no Iori
+357|Trick House Battle – แนะนำอยู่ที่ Free Game net
+358|Space Trick Battle – แนะนำอยู่ที่ Action Game no Iori
+359|หน้าแนะนำ

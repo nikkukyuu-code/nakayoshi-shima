@@ -355,4 +355,6 @@
 354|Ссылка скопирована
 355|Версия {0}
 356|Посещения {0}
-357|Action Game no Iori
+357|Trick House Battle – Представлено на Free Game net
+358|Space Trick Battle – Представлено на Action Game no Iori
+359|Рекомендуемые страницы

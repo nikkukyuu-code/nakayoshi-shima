@@ -355,4 +355,6 @@
 354|Đã sao chép liên kết
 355|Phiên bản {0}
 356|Lượt truy cập {0}
-357|Action Game no Iori
+357|Trick House Battle – Đang được giới thiệu trên Free Game net
+358|Space Trick Battle – Đang được giới thiệu trên Action Game no Iori
+359|Trang giới thiệu

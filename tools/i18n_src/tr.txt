@@ -355,4 +355,6 @@
 354|Bağlantı kopyalandı
 355|Sürüm {0}
 356|Erişim {0}
-357|Action Game no Iori
+357|Trick House Battle – Free Game net'te tanıtılıyor
+358|Space Trick Battle – Action Game no Iori'de tanıtılıyor
+359|Öne çıkan sayfalar

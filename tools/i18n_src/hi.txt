@@ -355,4 +355,6 @@
 354|लिंक कॉपी हो गया
 355|संस्करण {0}
 356|विज़िट {0}
-357|Action Game no Iori
+357|Trick House Battle – Free Game net पर प्रस्तुत
+358|Space Trick Battle – Action Game no Iori पर प्रस्तुत
+359|विशेष पृष्ठ

@@ -355,4 +355,6 @@
 354|Tautan disalin
 355|Versi {0}
 356|Akses {0}
-357|Action Game no Iori
+357|Trick House Battle – Ditampilkan di Free Game net
+358|Space Trick Battle – Ditampilkan di Action Game no Iori
+359|Halaman unggulan
