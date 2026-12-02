@@ -179,7 +179,7 @@
     var r = $('stage').getBoundingClientRect(), dpr = Math.min(2, window.devicePixelRatio || 1);
     view.w = r.width; view.h = r.height; view.dpr = dpr;
     cv.width = Math.max(1, Math.round(r.width * dpr)); cv.height = Math.max(1, Math.round(r.height * dpr));
-    view.ts = clamp(Math.min(r.width / 10, r.height / 8), 30, 54);
+    view.ts = clamp(Math.min(r.width / 10, r.height / 8), 30, (window.NKPC && window.NKPC.pc) ? 72 : 54); // PC: wider play area → bigger tiles
   }
   var toastTimer = 0;
   function toast(msg) { var t = $('toast'); t.textContent = msg; t.classList.add('show'); clearTimeout(toastTimer); toastTimer = setTimeout(function () { t.classList.remove('show'); }, 2200); }
