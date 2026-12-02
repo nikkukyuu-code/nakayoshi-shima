@@ -30,7 +30,7 @@
 <!--nk-autoupdate--><script>
 /* 自動更新: 新しい版が公開されたら、安全なとき（タイトル画面など・試合中でない）だけ自動で読み込み直す。記録(localStorage)には触れない。 */
 (function () {
-  var PAGE_LABEL = '2026-12-02 10:09:28';
+  var PAGE_LABEL = '2026-12-02 12:09:07';
   var URL = '/nakayoshi-shima/version.json', KEY = 'nkReloadFor:nakayoshi-shima', EVERY = 60;
   function safe() { try { return !!(document.getElementById('scr-title').classList.contains('active') && !document.querySelector('.overlay.show')); } catch (e) { return false; } }
   var busy = false;
@@ -52,14 +52,14 @@
   window.addEventListener('pageshow', function (e) { if (e.persisted) check(); });
 })();
 </script><!--/nk-autoupdate-->
-<script>window.NK_I18N_CFG={"base": "../", "anchors": [["h1.logo", "prepend"], ["#hud-title", "prepend"], ["#scr-dex .sub-head h2", "prepend"], ["#scr-shop .sub-head h2", "prepend"], ["#scr-inv .sub-head h2", "prepend"], ["#scr-house .sub-head h2", "prepend"], ["#scr-howto .sub-head h2", "prepend"]]};</script><script src="../i18n/i18n.js?v=20261202100928"></script>
+<script>window.NK_I18N_CFG={"base": "../", "anchors": [["h1.logo", "prepend"], ["#hud-title", "prepend"], ["#scr-dex .sub-head h2", "prepend"], ["#scr-shop .sub-head h2", "prepend"], ["#scr-inv .sub-head h2", "prepend"], ["#scr-house .sub-head h2", "prepend"], ["#scr-howto .sub-head h2", "prepend"]]};</script><script src="../i18n/i18n.js?v=20261202120907"></script>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no" />
-<meta name="nk-v" content="20261202100928" />
+<meta name="nk-v" content="20261202120907" />
 <title>なかよし島</title>
 <meta name="description" content="どうぶつたちとくらす島のブラウザゲーム。魚つり・虫とり・くだもの集め、おみせで家具や服を買って、自分のおうちをかざろう。" />
 <meta name="theme-color" content="#2f8fb0" />
 <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
-<link rel="stylesheet" href="css/style.css?v=20261202100928" />
+<link rel="stylesheet" href="css/style.css?v=20261202120907" />
 <script>if (document.documentElement.lang === 'ar') document.documentElement.classList.add('is-rtl');</script>
 <script>
 /* 訪問ログ (nikkukyuu-visitlog): 1タブ1回 + 人らしい訪問の印・共有ボタン（対戦はないので対戦の記録はなし）。IPや個人情報は送らない。失敗しても何もしない。 */
@@ -107,7 +107,7 @@
       <span class="t-top-r"><button type="button" class="mini share-btn" data-share-btn data-share-title="なかよし島" data-share-text="ブラウザゲーム「なかよし島」 ほかのゲームもこちらから遊べます">📤 共有</button><button type="button" id="btn-mute" class="mini">🔊 音ON</button></span>
     </div>
     <h1 class="logo">なかよし<span>島</span></h1>
-    <nav class="nk-feat" aria-label="掲載サイト"><a class="nk-feat-a nk-feat-hh" href="https://game16.net/burage/rpg/rts/trick-house-battle/" target="_blank" rel="noopener">トリックハウスバトル – 無料ゲームnetで紹介中</a><a class="nk-feat-a nk-feat-stb" href="https://game-ac.com/free/shooting/yoko/space-trick-battle/" target="_blank" rel="noopener">スペーストリックバトル – アクションゲームの庵で紹介中</a></nav>
+    <nav class="nk-feat" aria-label="掲載サイト"><a class="nk-feat-a nk-feat-hh" href="https://game16.net/burage/rpg/rts/trick-house-battle/" target="_blank" rel="noopener"><span class="nk-feat-full">トリックハウスバトル – 無料ゲームnetで紹介中</span><span class="nk-feat-short">無料ゲームnetで紹介中</span></a><a class="nk-feat-a nk-feat-stb" href="https://game-ac.com/free/shooting/yoko/space-trick-battle/" target="_blank" rel="noopener"><span class="nk-feat-full">スペーストリックバトル – アクションゲームの庵で紹介中</span><span class="nk-feat-short">アクションゲームの庵で紹介中</span></a></nav>
     <div class="hero"><canvas id="hero-cv"></canvas></div>
     <button type="button" id="btn-play" class="btn big">🏝 あそぶ</button>
     <div class="btn-row">
@@ -252,12 +252,12 @@
     <button type="button" id="pick-close" class="btn sub">やめる</button>
   </div></div>
 </div>
-<script src="js/data.js?v=20261202100928"></script>
-<script src="js/art.js?v=20261202100928"></script>
-<script src="js/save.js?v=20261202100928"></script>
-<script src="js/meta.js?v=20261202100928"></script>
-<script src="js/sound.js?v=20261202100928"></script>
-<script src="js/game.js?v=20261202100928"></script>
+<script src="js/data.js?v=20261202120907"></script>
+<script src="js/art.js?v=20261202120907"></script>
+<script src="js/save.js?v=20261202120907"></script>
+<script src="js/meta.js?v=20261202120907"></script>
+<script src="js/sound.js?v=20261202120907"></script>
+<script src="js/game.js?v=20261202120907"></script>
 <script>
 /* 共有ボタン: navigator.share → fallback copy + toast (X / LINE) */
 (function () {

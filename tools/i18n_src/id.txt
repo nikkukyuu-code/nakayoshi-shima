@@ -358,3 +358,5 @@
 357|Trick House Battle – Ditampilkan di Free Game net
 358|Space Trick Battle – Ditampilkan di Action Game no Iori
 359|Halaman unggulan
+360|Ditampilkan di Free Game net
+361|Ditampilkan di Action Game no Iori

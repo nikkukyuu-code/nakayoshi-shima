@@ -358,3 +358,5 @@
 357|Trick House Battle – En vedette sur Free Game net
 358|Space Trick Battle – En vedette sur Action Game no Iori
 359|Pages mises en avant
+360|En vedette sur Free Game net
+361|En vedette sur Action Game no Iori
