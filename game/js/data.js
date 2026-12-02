@@ -1,7 +1,7 @@
 /* なかよし島 — game data (all original). Japanese strings are the source text; ../i18n/*.js translate them at runtime. */
 (function () {
   'use strict';
-  var BUILD_TIME = 1796192159289;
+  var BUILD_TIME = 1796209953025;
   var NK = window.NK = window.NK || {};
   NK.BUILD_TIME = BUILD_TIME;
 
